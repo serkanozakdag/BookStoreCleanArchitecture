@@ -6,7 +6,7 @@ namespace BookStore.Persistence.Repositories
 {
     public class BookRepository : RepositoryBase<Book>, IBookRepository
     {
-        protected BookRepository(RepositoryContext context) : base(context)
+        public BookRepository(RepositoryContext context) : base(context)
         {
         }
 
