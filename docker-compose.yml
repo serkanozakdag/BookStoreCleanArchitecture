@@ -1,0 +1,6 @@
+services:
+  bookstore.webapi:
+    image: ${DOCKER_REGISTRY-}bookstorewebapi
+    build:
+      context: .
+      dockerfile: src/BookStore.WebApi/Dockerfile
