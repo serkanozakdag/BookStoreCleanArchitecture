@@ -9,6 +9,6 @@ namespace BookStore.Application.Interfaces
     public interface IRepositoryManager 
     {
         IBookRepository Book { get; }
-        void Save();
+        Task SaveAsync();
     }
 }

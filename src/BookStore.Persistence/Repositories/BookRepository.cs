@@ -1,6 +1,7 @@
 ﻿using BookStore.Application.Interfaces;
 using BookStore.Domain.Entities;
 using BookStore.Persistence.EF;
+using Microsoft.EntityFrameworkCore;
 
 namespace BookStore.Persistence.Repositories
 {
@@ -12,12 +13,20 @@ namespace BookStore.Persistence.Repositories
 
         public void CreateOneBook(Book book) => Create(book);
         public void DeleteOneBook(Book book) => Delete(book);
-        public IQueryable<Book> GetAllBooks(bool trackChanges) =>
-            FindAll(trackChanges)
-            .OrderBy(b => b.Id);
-        public Book? GetOneBookById(int id, bool trackChanges) =>
-            FindByCondition(b => b.Id.Equals(id), trackChanges)
-            .SingleOrDefault();
+        
+        public async Task<IEnumerable<Book>> GetAllBooksAsync(bool trackChanges)
+        {
+            return await FindAll(trackChanges)
+                .OrderBy(b => b.Id)
+                .ToListAsync();
+        }
+
+        public async Task<Book?> GetOneBookByIdAsync(int id, bool trackChanges)
+        {
+           return await FindByCondition(b => b.Id.Equals(id), trackChanges)
+                .SingleOrDefaultAsync();
+        }
+
         public void UpdateOneBook(Book book) => Update(book);
     }
 }
