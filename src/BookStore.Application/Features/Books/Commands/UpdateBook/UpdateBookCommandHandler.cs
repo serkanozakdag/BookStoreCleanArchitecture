@@ -17,16 +17,18 @@ namespace BookStore.Application.Features.Books.Commands.UpdateBook
         public async Task Handle(UpdateBookCommand request, CancellationToken cancellationToken)
         {
             // check entity
-            var entity = await _manager.Book.GetOneBookByIdAsync(request.Id, request.TrackChange);
+            var entity = await _manager.Book.GetOneBookByIdAsync(request.Id, false);
+            
+            
             if (entity is null)
                 throw new Exception($"Book with id:{request.Id} could not found.");
 
             entity.Title = request.Title;
             entity.Price = request.Price;
 
-            _manager.Book.Update(entity);
+             _manager.Book.Update(entity);
             await _manager.SaveAsync();
-
+           
         }
     }
 }

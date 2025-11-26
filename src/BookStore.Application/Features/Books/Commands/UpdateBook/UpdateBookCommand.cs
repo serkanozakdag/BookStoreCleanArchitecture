@@ -1,4 +1,5 @@
-﻿using MediatR;
+﻿using BookStore.Domain.Entities;
+using MediatR;
 
 namespace BookStore.Application.Features.Books.Commands.UpdateBook
 {

@@ -1,14 +1,39 @@
 services:
+  
+  mssqldb:
+   
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: ${MSSQL_PASSWORD}
+    
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U '${MSSQL_USER}' -C -P '${MSSQL_PASSWORD}' -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      retries: 5
+      start_period: 10s
+    
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+    networks:
+      - mynetwork
+
   bookstore.webapi:
     image: ${DOCKER_REGISTRY-}bookstorewebapi
     build:
       context: .
       dockerfile: src/BookStore.WebApi/Dockerfile
     environment:
-      - ASPNETCORE_ENVIRONMENT=Development
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: "Server=mssqldb,1433;Database=${DB_DATABASE};User Id=${MSSQL_USER};Password=${MSSQL_PASSWORD};TrustServerCertificate=True;"
       
     networks:
       - mynetwork
+    depends_on:
+       mssqldb:
+         condition: service_healthy  
   nginx:
     image: nginx
     ports:
@@ -23,3 +48,6 @@ services:
 networks:
   mynetwork:
     driver: bridge
+
+volumes:
+  mssql_data:

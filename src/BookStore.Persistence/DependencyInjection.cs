@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Interfaces;
+﻿using System.Reflection;
+using BookStore.Application.Interfaces;
 using BookStore.Persistence.EF;
 using BookStore.Persistence.Repositories;
 using Microsoft.EntityFrameworkCore;
@@ -13,7 +14,10 @@ namespace BookStore.Persistence
 
             services.AddDbContext<RepositoryContext>(options =>
             {
-                options.UseSqlServer(configuration.GetConnectionString("DefaultConnection"));
+                options.UseSqlServer(configuration.GetConnectionString("DefaultConnection"), configure =>
+                {   
+                    configure.MigrationsAssembly("BookStore.WebApi");
+                });
             });
 
             services.AddScoped<IRepositoryManager, RepositoryManager>();

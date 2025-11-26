@@ -1,4 +1,4 @@
-namespace BookStore.WebApi
+namespace BookStore.Presentation.Controllers
 {
     public class WeatherForecast
     {
