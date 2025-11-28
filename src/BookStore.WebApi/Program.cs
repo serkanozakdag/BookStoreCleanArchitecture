@@ -1,6 +1,8 @@
 using BookStore.Application;
+using BookStore.Application.Common.Interfaces;
 using BookStore.Infrastructure;
 using BookStore.Persistence;
+using BookStore.WebApi.Extensions;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -16,6 +18,11 @@ builder.Services.AddBookStorePersistence(builder.Configuration);
 builder.Services.AddBookStoreInfrastructureServices();
 
 var app = builder.Build();
+
+
+var logger = app.Services.GetRequiredService<IloggerService>();
+
+app.ConfigureExceptionHandler(logger);
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

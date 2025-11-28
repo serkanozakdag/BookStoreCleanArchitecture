@@ -16,6 +16,7 @@ namespace BookStore.Application.Features.Books.Queries
         public async Task<IEnumerable<Book>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
         {
 
+           // throw new Exception("Just for testing Error Middleware integration");
             return await _manager.Book.GetAllBooksAsync(request.TrackChange);
 
         }

@@ -10,7 +10,7 @@ namespace BookStore.Infrastructure
         public static IServiceCollection AddBookStoreInfrastructureServices(this IServiceCollection services)
         {
             LogManager.Setup().LoadConfigurationFromFile(string.Concat(Directory.GetCurrentDirectory(), "/nlog.config"));
-            services.AddScoped<IloggerService, LoggerManager>();
+            services.AddSingleton<IloggerService, LoggerManager>();
 
             return services;
         }
