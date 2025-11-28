@@ -30,6 +30,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\BookStore.Application\BookStore.Application.csproj" />
+    <ProjectReference Include="..\BookStore.Infrastructure\BookStore.Infrastructure.csproj" />
     <ProjectReference Include="..\BookStore.Persistence\BookStore.Persistence.csproj" />
     <ProjectReference Include="..\BookStore.Presentation\BookStore.Presentation.csproj" />
   </ItemGroup>

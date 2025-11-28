@@ -102,7 +102,7 @@ namespace BookStore.Presentation.Controllers
         }
 
         [HttpPatch("{id:int}")]
-        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, [FromBody] JsonPatchDocument<Book> bookPatch)
+        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, [FromBody] JsonPatchDocument<Book?> bookPatch)
         {
             try
             {

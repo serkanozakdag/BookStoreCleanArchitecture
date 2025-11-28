@@ -1,4 +1,5 @@
 using BookStore.Application;
+using BookStore.Infrastructure;
 using BookStore.Persistence;
 using Scalar.AspNetCore;
 
@@ -12,6 +13,7 @@ builder.Services.AddOpenApi("api");
 
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
+builder.Services.AddBookStoreInfrastructureServices();
 
 var app = builder.Build();
 

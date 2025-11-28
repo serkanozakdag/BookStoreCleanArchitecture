@@ -23,6 +23,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.WebApi", "src\Boo
 EndProject
 Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Infrastructure", "src\BookStore.Infrastructure\BookStore.Infrastructure.csproj", "{51745B9A-F8E4-4143-9062-063EBA8129CE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -53,6 +55,10 @@ Global
 		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51745B9A-F8E4-4143-9062-063EBA8129CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51745B9A-F8E4-4143-9062-063EBA8129CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51745B9A-F8E4-4143-9062-063EBA8129CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51745B9A-F8E4-4143-9062-063EBA8129CE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -66,6 +72,7 @@ Global
 		{32923492-0848-4768-87B0-2B3878D18EBC} = {70D9A9B1-CF88-48E8-957C-BAB57CF90C42}
 		{BE23D389-04C3-4982-A407-FA0C34F4BC36} = {915AAF44-ACF6-4DE2-959D-AB24D8D69ABC}
 		{9B7641FC-4B7F-4BCE-895F-BFBBB74F1A04} = {915AAF44-ACF6-4DE2-959D-AB24D8D69ABC}
+		{51745B9A-F8E4-4143-9062-063EBA8129CE} = {70D9A9B1-CF88-48E8-957C-BAB57CF90C42}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E7E8DD4F-5A5E-41C8-9CD0-1E617C739E75}

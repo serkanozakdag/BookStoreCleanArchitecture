@@ -1,0 +1,12 @@
+2025-11-28 15:31:22.9367 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-28 15:31:22.9627 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-28 15:31:22.9967 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-28 15:33:25.7282 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-28 15:33:25.7625 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-28 15:33:25.7955 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-28 15:36:07.8833 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-28 15:36:07.9081 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-28 15:36:07.9368 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-28 15:46:24.8013 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-28 15:46:24.8268 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-28 15:46:24.8547 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
