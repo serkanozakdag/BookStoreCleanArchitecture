@@ -1,4 +1,4 @@
-﻿using BookStore.Application.Interfaces;
+﻿using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Persistence.EF;
 
 namespace BookStore.Persistence.Repositories

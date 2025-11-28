@@ -1,6 +1,6 @@
 ﻿using BookStore.Domain.Entities;
 
-namespace BookStore.Application.Interfaces
+namespace BookStore.Application.Common.Interfaces.EfCore
 {
     public interface IBookRepository : IRepositoryBase<Book>
     {

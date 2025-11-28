@@ -1,5 +1,5 @@
 ﻿using BookStore.Application.Common.Interfaces;
-using BookStore.Application.Interfaces;
+using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Domain.Entities;
 using MediatR;
 
@@ -26,7 +26,7 @@ namespace BookStore.Application.Features.Books.Commands.UpdatePatchBook
                 _logger.LogError(errorMessage);
                 throw new Exception(errorMessage);
             }
-                
+
 
             request.BookPatch?.ApplyTo(entity);
             await UpdateOneBook(request.Id, entity, true);
@@ -35,7 +35,7 @@ namespace BookStore.Application.Features.Books.Commands.UpdatePatchBook
 
 
         }
-        private async Task UpdateOneBook(int id , Book book , bool trackChanges)
+        private async Task UpdateOneBook(int id, Book book, bool trackChanges)
         {
             var entity = await _manager.Book.GetOneBookByIdAsync(id, trackChanges);
             if (entity is null)

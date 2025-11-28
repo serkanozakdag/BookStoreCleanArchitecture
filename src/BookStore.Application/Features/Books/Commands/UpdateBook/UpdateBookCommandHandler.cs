@@ -1,5 +1,5 @@
 ﻿using BookStore.Application.Common.Interfaces;
-using BookStore.Application.Interfaces;
+using BookStore.Application.Common.Interfaces.EfCore;
 using MediatR;
 
 namespace BookStore.Application.Features.Books.Commands.UpdateBook

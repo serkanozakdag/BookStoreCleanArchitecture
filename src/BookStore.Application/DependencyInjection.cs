@@ -1,7 +1,5 @@
 ﻿using System.Reflection;
 using Microsoft.Extensions.DependencyInjection;
-using MediatR;
-using BookStore.Application.Interfaces;
 
 namespace BookStore.Application
 {
@@ -11,7 +9,7 @@ namespace BookStore.Application
         {
             // Register application services here
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));
-            
+
             return services;
         }
     }

@@ -1,13 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Linq.Expressions;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Linq.Expressions;
 
-namespace BookStore.Application.Interfaces
+namespace BookStore.Application.Common.Interfaces.EfCore
 {
-    public interface IRepositoryBase <T>
+    public interface IRepositoryBase<T>
     {
         // CRUD
         IQueryable<T> FindAll(bool trackChanges);

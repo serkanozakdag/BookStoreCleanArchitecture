@@ -1,10 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using BookStore.Application.Common.Interfaces;
-using BookStore.Application.Interfaces;
+﻿using BookStore.Application.Common.Interfaces;
+using BookStore.Application.Common.Interfaces.EfCore;
 using MediatR;
 
 namespace BookStore.Application.Features.Books.Commands.DeleteBook
@@ -24,15 +19,15 @@ namespace BookStore.Application.Features.Books.Commands.DeleteBook
         {
 
             // check entity 
-            var entity = await _manager.Book.GetOneBookByIdAsync(request.id,false);
-           
-            if (entity is null) 
+            var entity = await _manager.Book.GetOneBookByIdAsync(request.id, false);
+
+            if (entity is null)
             {
                 string errorMessage = $"Book with id:{request.id} could not found.";
                 _logger.LogInfo(errorMessage);
                 throw new Exception(errorMessage);
             }
-               
+
             _manager.Book.DeleteOneBook(entity);
             await _manager.SaveAsync(); ;
             return Unit.Value;

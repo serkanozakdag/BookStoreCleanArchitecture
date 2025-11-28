@@ -1,5 +1,5 @@
 ﻿using System.Linq.Expressions;
-using BookStore.Application.Interfaces;
+using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Persistence.EF;
 using Microsoft.EntityFrameworkCore;
 
