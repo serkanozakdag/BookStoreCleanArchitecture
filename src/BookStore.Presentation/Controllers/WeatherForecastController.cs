@@ -1,3 +1,4 @@
+using BookStore.Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 

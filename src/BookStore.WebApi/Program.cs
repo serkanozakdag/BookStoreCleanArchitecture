@@ -15,7 +15,7 @@ builder.Services.AddOpenApi("api");
 
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
-builder.Services.AddBookStoreInfrastructureServices();
+builder.Services.AddBookStoreInfrastructureServices(builder.Configuration);
 
 var app = builder.Build();
 

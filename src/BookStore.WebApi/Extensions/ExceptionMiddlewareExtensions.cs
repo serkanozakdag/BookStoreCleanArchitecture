@@ -23,7 +23,7 @@ namespace BookStore.WebApi.Extensions
                             _ => StatusCodes.Status500InternalServerError
                         };
 
-                        logger.LogError($"Something went wrong: {contextFeature.Error}");
+                        logger.LogError(contextFeature.Error,$"Something went wrong: {contextFeature.Error.Message}");
                         await context.Response.WriteAsync(new ErrorDetails
                         {
                             StatusCode = context.Response.StatusCode,

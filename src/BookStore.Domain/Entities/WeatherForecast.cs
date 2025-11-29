@@ -1,4 +1,4 @@
-namespace BookStore.Presentation.Controllers
+namespace BookStore.Domain.Entities
 {
     public class WeatherForecast
     {

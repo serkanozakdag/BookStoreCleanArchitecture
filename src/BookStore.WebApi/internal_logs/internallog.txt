@@ -10,3 +10,767 @@
 2025-11-28 15:46:24.8013 Info Registered target NLog.Targets.FileTarget(Name=logfile)
 2025-11-28 15:46:24.8268 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
 2025-11-28 15:46:24.8547 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:19:09.8305 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:19:09.8586 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:19:09.8869 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:32:31.6790 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:32:31.6897 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:32:31.7051 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:32:32.2436 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 11:32:32.2436 Info LogFactory has been disposed.
+2025-11-29 11:32:36.0871 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:32:36.0977 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:32:36.0977 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:32:53.1260 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 11:32:53.1322 Info LogFactory has been disposed.
+2025-11-29 11:34:12.2164 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:34:12.2275 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:34:12.2436 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:34:12.7021 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 11:34:12.7070 Info LogFactory has been disposed.
+2025-11-29 11:34:17.5682 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:34:17.5682 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:34:17.5943 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:34:18.4988 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 11:34:18.5051 Info LogFactory has been disposed.
+2025-11-29 11:35:20.5069 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:35:20.5176 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:35:20.5330 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:35:21.5247 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 11:35:21.5247 Info LogFactory has been disposed.
+2025-11-29 11:36:17.3491 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:36:17.3491 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:36:17.3752 Info Configuration initialized: TargetNames=logfile, ConfigItems=12, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:36:19.1286 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 11:36:19.1286 Info LogFactory has been disposed.
+2025-11-29 11:46:50.2161 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:46:50.2314 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:46:50.2340 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:46:50.2340 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 11:46:50.2340 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:46:50.2547 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 11:46:50.2693 Info Configuration initialized: TargetNames=logfile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:51:24.8372 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:51:24.8523 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:51:24.8523 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 11:51:24.8607 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'logfile' not found for logging rule: *.
+2025-11-29 11:51:24.8607 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:51:24.8828 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 11:51:24.8974 Info Configuration initialized: TargetNames=jsonFile, ConfigItems=22, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:53:42.4770 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:53:42.4898 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:53:42.4898 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 11:53:42.5007 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:53:42.5248 Info Configuration initialized: TargetNames=jsonFile, ConfigItems=22, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 11:57:50.6501 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 11:57:50.6630 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:57:50.6630 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 11:57:50.6630 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 11:57:50.6742 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 11:57:50.6971 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:05:04.5247 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:05:04.5393 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 12:05:04.5393 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 12:05:04.5393 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:05:04.5527 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:05:04.5802 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:10:58.2792 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:10:58.2930 Warn Error has been raised. Exception: NLog.NLogConfigurationException: ${longdate} cannot assign unknown property 'format='
+2025-11-29 12:10:58.2964 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'LongDateLayoutRenderer' has no default property to assign value mm\\
+2025-11-29 12:10:58.2964 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'LongDateLayoutRenderer' has no default property to assign value ss
+2025-11-29 12:10:58.2964 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'LongDateLayoutRenderer' has same property '=' assigned twice
+2025-11-29 12:10:58.2964 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:10:58.2964 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:10:58.3304 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:18:17.3865 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:18:17.4021 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:18:17.4101 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:18:17.4343 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:19:45.6677 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:19:45.6831 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:19:45.6890 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:19:45.7149 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:21:57.5621 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:21:57.5768 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:21:57.5828 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:21:57.6073 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:23:25.9387 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:23:25.9519 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:23:25.9582 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:23:25.9821 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=33, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:25:59.8440 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:25:59.8579 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:25:59.8635 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:25:59.8875 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:34:05.8505 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:34:05.8652 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:34:05.8652 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:34:05.9013 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:36:46.5838 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:36:46.5972 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:36:46.5972 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:36:46.6288 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:39:51.9797 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:39:51.9925 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exception.message' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:39:52.0227 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:39:52.0321 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:39:52.0547 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=27, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:41:10.3331 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:41:10.3331 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:41:10.3331 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:41:10.3331 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:41:10.3331 Info Closing old configuration.
+2025-11-29 12:41:10.3644 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:41:24.2125 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:41:24.2244 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:41:24.2244 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:41:24.2487 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:43:34.6972 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:43:34.6972 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:43:34.6972 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:43:34.7032 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:43:34.7032 Info Closing old configuration.
+2025-11-29 12:43:34.7032 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:44:57.9316 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:44:57.9316 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:44:57.9316 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:44:57.9316 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exception.message' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:44:57.9316 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exceptions' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:44:57.9375 Warn Error has been raised. Exception: NLog.NLogConfigurationException: ${exceptions} cannot assign unknown property 'format='
+2025-11-29 12:44:57.9375 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:44:57.9375 Info Closing old configuration.
+2025-11-29 12:44:57.9375 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=25, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:45:01.0324 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:45:01.0457 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exception.message' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:45:01.0830 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exceptions' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:45:01.0830 Warn Error has been raised. Exception: NLog.NLogConfigurationException: ${exceptions} cannot assign unknown property 'format='
+2025-11-29 12:45:01.0830 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:45:01.0940 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:45:01.1144 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=25, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:45:22.9364 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:45:22.9471 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exception.message' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:45:22.9590 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exceptions' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:45:22.9590 Warn Error has been raised. Exception: NLog.NLogConfigurationException: ${exceptions} cannot assign unknown property 'format='
+2025-11-29 12:45:22.9590 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:45:22.9590 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:45:22.9848 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=25, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:46:07.4791 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:46:07.4960 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:46:07.4960 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:46:07.4960 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create LayoutRenderer with unknown type-alias: 'exceptions' - Verify type-alias and check extension is included.
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Layouts.LayoutParser.GetLayoutRenderer(String typeName, ConfigurationItemFactory configurationItemFactory, Nullable`1 throwConfigExceptions)
+2025-11-29 12:46:07.4996 Warn Error has been raised. Exception: NLog.NLogConfigurationException: ${exceptions} cannot assign unknown property 'format='
+2025-11-29 12:46:07.4996 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:46:07.4996 Info Closing old configuration.
+2025-11-29 12:46:07.4996 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=27, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:47:03.8698 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:47:03.8698 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:47:03.8698 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:47:03.8698 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:47:03.8698 Info Closing old configuration.
+2025-11-29 12:47:03.8807 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:50:19.8953 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:50:19.9112 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:50:19.9112 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:50:19.9524 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:55:46.8010 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:55:46.8155 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:55:46.8155 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 12:55:46.8414 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:58:19.6211 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:58:19.6409 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:58:19.6409 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:58:19.6409 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:58:19.6409 Info Closing old configuration.
+2025-11-29 12:58:19.6576 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:59:16.5883 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:59:16.6067 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:59:16.6067 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:59:16.6067 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:59:16.6093 Info Closing old configuration.
+2025-11-29 12:59:16.6093 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:59:30.6608 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 12:59:30.6608 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 12:59:30.6608 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 12:59:30.6608 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 12:59:30.6608 Info Closing old configuration.
+2025-11-29 12:59:30.6608 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:00:16.0507 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 13:00:16.0675 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:00:16.0675 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:00:16.0675 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:00:16.0675 Info Closing old configuration.
+2025-11-29 13:00:16.0675 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:00:21.1456 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 13:00:21.1456 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:00:21.1456 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:00:21.1456 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:00:21.1456 Info Closing old configuration.
+2025-11-29 13:00:21.1456 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:01:05.2714 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 13:01:05.2946 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:01:05.2946 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:01:05.2964 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:01:05.2964 Info Closing old configuration.
+2025-11-29 13:01:05.2964 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:01:33.0125 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 13:01:33.0296 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:01:33.0304 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:01:33.0304 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:01:33.0304 Info Closing old configuration.
+2025-11-29 13:01:33.0304 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:01:42.4775 Info AutoReload Config File Monitor reloading configuration...
+2025-11-29 13:01:42.4775 Info Loading NLog config from XML file: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:01:42.4775 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:01:42.4775 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:01:42.4775 Info Closing old configuration.
+2025-11-29 13:01:42.4775 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:10:57.3681 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:10:57.3826 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:10:57.3826 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 13:10:57.4201 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:11:12.6211 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:11:12.6350 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:11:12.6412 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 13:11:12.6686 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=31, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 13:14:03.1498 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 13:14:03.1656 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 13:14:03.1656 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 13:14:03.1980 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:08:42.1287 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:08:42.1454 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:08:42.1454 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:08:42.1842 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:08:42.1842 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:08:42.2126 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:08:42.2126 Info Closing old configuration.
+2025-11-29 14:08:42.2301 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:11:08.8669 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:11:08.8841 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:11:08.8841 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:11:08.9241 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:11:08.9241 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:11:08.9510 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:13:13.8060 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:13:13.8247 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:13:13.8279 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:13:13.8707 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:13:13.8743 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:13:13.9022 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:14:26.1221 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:14:26.1393 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:14:26.1416 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:14:26.1781 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:14:26.1781 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:14:26.2043 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:16:30.5012 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:16:30.5170 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:16:30.5170 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:16:30.5543 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:16:30.5543 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:16:30.5709 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 14:16:30.5709 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 14:16:30.5850 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:17:24.5110 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:17:24.5268 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:17:24.5268 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:17:24.5718 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:17:24.5718 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:17:24.5896 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 14:17:24.5896 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 14:17:24.6038 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:44:05.0891 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:44:05.1025 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:44:05.1025 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:44:05.1409 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:44:05.1409 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:44:05.1592 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 14:44:05.1592 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 14:44:05.1773 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:44:33.8413 Info Closing old configuration.
+2025-11-29 14:44:33.8563 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:46:33.7583 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:46:33.7921 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:46:33.7921 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:46:33.8428 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:46:33.8452 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:46:33.8599 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 14:46:33.8599 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 14:46:33.8785 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:46:36.4857 Info Closing old configuration.
+2025-11-29 14:46:36.4997 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:47:47.2282 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 14:47:47.2512 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 14:47:47.2512 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:47:47.3028 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Target 'db' not found for logging rule: *.
+2025-11-29 14:47:47.3028 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 14:47:47.3221 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 14:47:47.3221 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 14:47:47.3372 Info Configuration initialized: TargetNames=logfile, jsonFile, ConfigItems=29, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 14:56:03.8972 Error Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:56:03.9460 Error Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config Exception: NLog.NLogConfigurationException: Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config
+ ---> NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+   at NLog.Config.LoggingConfigurationParser.CreateTargetType(String targetTypeName)
+   at NLog.Config.LoggingConfigurationParser.AddNewTargetFromConfig(String targetTypeName, ValidatedConfigurationElement targetElement, Boolean asyncWrap, Dictionary`2 typeNameToDefaultTargetParameters, ValidatedConfigurationElement defaultWrapperElement)
+   at NLog.Config.LoggingConfigurationParser.ParseTargetsElement(ValidatedConfigurationElement targetsElement)
+   at NLog.Config.LoggingConfigurationParser.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.LoggingConfigurationParser.LoadConfig(ILoggingConfigurationElement nlogConfig, String basePath)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogElement(ILoggingConfigurationElement nlogElement, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseTopLevel(ILoggingConfigurationElement content, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   --- End of inner exception stack trace ---
+2025-11-29 14:56:03.9460 Error Failed loading from config file location: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config Exception: NLog.NLogConfigurationException: Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config
+ ---> NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+   at NLog.Config.LoggingConfigurationParser.CreateTargetType(String targetTypeName)
+   at NLog.Config.LoggingConfigurationParser.AddNewTargetFromConfig(String targetTypeName, ValidatedConfigurationElement targetElement, Boolean asyncWrap, Dictionary`2 typeNameToDefaultTargetParameters, ValidatedConfigurationElement defaultWrapperElement)
+   at NLog.Config.LoggingConfigurationParser.ParseTargetsElement(ValidatedConfigurationElement targetsElement)
+   at NLog.Config.LoggingConfigurationParser.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.LoggingConfigurationParser.LoadConfig(ILoggingConfigurationElement nlogConfig, String basePath)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogElement(ILoggingConfigurationElement nlogElement, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseTopLevel(ILoggingConfigurationElement content, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   --- End of inner exception stack trace ---
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   at NLog.Config.XmlLoggingConfiguration..ctor(TextReader xmlSource, String filePath, LogFactory logFactory)
+   at NLog.Config.LoggingConfigurationFileLoader.LoadXmlLoggingConfigurationFile(LogFactory logFactory, String configFile)
+   at NLog.Config.LoggingConfigurationFileLoader.TryLoadLoggingConfiguration(LogFactory logFactory, String configFile, LoggingConfiguration& config)
+2025-11-29 14:59:42.0033 Error Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 14:59:42.0487 Error Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config Exception: NLog.NLogConfigurationException: Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config
+ ---> NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+   at NLog.Config.LoggingConfigurationParser.CreateTargetType(String targetTypeName)
+   at NLog.Config.LoggingConfigurationParser.AddNewTargetFromConfig(String targetTypeName, ValidatedConfigurationElement targetElement, Boolean asyncWrap, Dictionary`2 typeNameToDefaultTargetParameters, ValidatedConfigurationElement defaultWrapperElement)
+   at NLog.Config.LoggingConfigurationParser.ParseTargetsElement(ValidatedConfigurationElement targetsElement)
+   at NLog.Config.LoggingConfigurationParser.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.LoggingConfigurationParser.LoadConfig(ILoggingConfigurationElement nlogConfig, String basePath)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogElement(ILoggingConfigurationElement nlogElement, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseTopLevel(ILoggingConfigurationElement content, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   --- End of inner exception stack trace ---
+2025-11-29 14:59:42.0487 Error Failed loading from config file location: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config Exception: NLog.NLogConfigurationException: Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config
+ ---> NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'Database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+   at NLog.Config.LoggingConfigurationParser.CreateTargetType(String targetTypeName)
+   at NLog.Config.LoggingConfigurationParser.AddNewTargetFromConfig(String targetTypeName, ValidatedConfigurationElement targetElement, Boolean asyncWrap, Dictionary`2 typeNameToDefaultTargetParameters, ValidatedConfigurationElement defaultWrapperElement)
+   at NLog.Config.LoggingConfigurationParser.ParseTargetsElement(ValidatedConfigurationElement targetsElement)
+   at NLog.Config.LoggingConfigurationParser.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.LoggingConfigurationParser.LoadConfig(ILoggingConfigurationElement nlogConfig, String basePath)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogElement(ILoggingConfigurationElement nlogElement, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseTopLevel(ILoggingConfigurationElement content, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   --- End of inner exception stack trace ---
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   at NLog.Config.XmlLoggingConfiguration..ctor(TextReader xmlSource, String filePath, LogFactory logFactory)
+   at NLog.Config.LoggingConfigurationFileLoader.LoadXmlLoggingConfigurationFile(LogFactory logFactory, String configFile)
+   at NLog.Config.LoggingConfigurationFileLoader.TryLoadLoggingConfiguration(LogFactory logFactory, String configFile, LoggingConfiguration& config)
+2025-11-29 15:02:07.2750 Error Error has been raised. Exception: NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+2025-11-29 15:02:07.3259 Error Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config Exception: NLog.NLogConfigurationException: Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config
+ ---> NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+   at NLog.Config.LoggingConfigurationParser.CreateTargetType(String targetTypeName)
+   at NLog.Config.LoggingConfigurationParser.AddNewTargetFromConfig(String targetTypeName, ValidatedConfigurationElement targetElement, Boolean asyncWrap, Dictionary`2 typeNameToDefaultTargetParameters, ValidatedConfigurationElement defaultWrapperElement)
+   at NLog.Config.LoggingConfigurationParser.ParseTargetsElement(ValidatedConfigurationElement targetsElement)
+   at NLog.Config.LoggingConfigurationParser.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.LoggingConfigurationParser.LoadConfig(ILoggingConfigurationElement nlogConfig, String basePath)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogElement(ILoggingConfigurationElement nlogElement, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseTopLevel(ILoggingConfigurationElement content, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   --- End of inner exception stack trace ---
+2025-11-29 15:02:07.3278 Error Failed loading from config file location: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config Exception: NLog.NLogConfigurationException: Failed loading NLog configuration. Failed to create Target with unknown type-alias: 'database' - Extension NLog.Database not included?  FilePath: C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi/nlog.config
+ ---> NLog.NLogConfigurationException: Failed to create Target with unknown type-alias: 'database' - Extension NLog.Database not included?
+   at NLog.Config.FactoryExtensions.CreateInstance[TBaseType](IFactory`1 factory, String typeAlias)
+   at NLog.Config.LoggingConfigurationParser.FactoryCreateInstance[T](String typeName, IFactory`1 factory)
+   at NLog.Config.LoggingConfigurationParser.CreateTargetType(String targetTypeName)
+   at NLog.Config.LoggingConfigurationParser.AddNewTargetFromConfig(String targetTypeName, ValidatedConfigurationElement targetElement, Boolean asyncWrap, Dictionary`2 typeNameToDefaultTargetParameters, ValidatedConfigurationElement defaultWrapperElement)
+   at NLog.Config.LoggingConfigurationParser.ParseTargetsElement(ValidatedConfigurationElement targetsElement)
+   at NLog.Config.LoggingConfigurationParser.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogSection(ILoggingConfigurationElement configSection)
+   at NLog.Config.LoggingConfigurationParser.LoadConfig(ILoggingConfigurationElement nlogConfig, String basePath)
+   at NLog.Config.XmlLoggingConfiguration.ParseNLogElement(ILoggingConfigurationElement nlogElement, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseTopLevel(ILoggingConfigurationElement content, String filePath, Boolean autoReloadDefault)
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   --- End of inner exception stack trace ---
+   at NLog.Config.XmlLoggingConfiguration.ParseFromTextReader(TextReader textReader, String filePath)
+   at NLog.Config.XmlLoggingConfiguration..ctor(TextReader xmlSource, String filePath, LogFactory logFactory)
+   at NLog.Config.LoggingConfigurationFileLoader.LoadXmlLoggingConfigurationFile(LogFactory logFactory, String configFile)
+   at NLog.Config.LoggingConfigurationFileLoader.TryLoadLoggingConfiguration(LogFactory logFactory, String configFile, LoggingConfiguration& config)
+2025-11-29 15:24:30.0809 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Unrecognized element 'variable(Name=LogsDb)' in section 'targets'
+2025-11-29 15:24:30.1786 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 15:24:30.1786 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 15:24:30.1979 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 15:24:30.2075 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 15:24:30.2286 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 15:24:30.2286 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 15:24:30.2892 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:24:36.0969 Info Closing old configuration.
+2025-11-29 15:24:36.1614 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:25:24.7156 Error DatabaseTarget(Name=db): Error when writing to database. Exception: Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - Bilinen böyle bir ana bilgisayar yok.)
+ ---> System.ComponentModel.Win32Exception (11001): Bilinen böyle bir ana bilgisayar yok.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at NLog.Targets.DatabaseTarget.OpenConnection(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.EnsureConnectionOpen(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.WriteLogEventSuppressTransactionScope(LogEventInfo logEvent, String connectionString)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:11001,State:0,Class:20
+2025-11-29 15:29:41.2177 Error DatabaseTarget(Name=db): Error when writing to database. Exception: Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - Bilinen böyle bir ana bilgisayar yok.)
+ ---> System.ComponentModel.Win32Exception (11001): Bilinen böyle bir ana bilgisayar yok.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at NLog.Targets.DatabaseTarget.OpenConnection(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.EnsureConnectionOpen(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.WriteLogEventSuppressTransactionScope(LogEventInfo logEvent, String connectionString)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:11001,State:0,Class:20
+2025-11-29 15:44:49.8367 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Unrecognized element 'variable(Name=LogsDb)' in section 'targets'
+2025-11-29 15:44:49.9101 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 15:44:49.9101 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 15:44:49.9239 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 15:44:49.9239 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 15:44:49.9562 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 15:44:49.9562 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 15:44:50.0108 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:44:50.0108 Info Closing old configuration.
+2025-11-29 15:44:50.0312 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:45:14.0605 Error DatabaseTarget(Name=db): Error when writing to database. Exception: Microsoft.Data.SqlClient.SqlException (0x80131904): Conversion failed when converting date and/or time from character string.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at NLog.Targets.DatabaseTarget.ExecuteDbCommandWithParameters(LogEventInfo logEvent, IDbConnection dbConnection, IDbTransaction dbTransaction)
+   at NLog.Targets.DatabaseTarget.WriteLogEventSuppressTransactionScope(LogEventInfo logEvent, String connectionString)
+ClientConnectionId:6c1bbd5f-e92c-4a78-b05f-05cbdcadbad0
+Error Number:241,State:1,Class:16
+2025-11-29 15:46:20.8793 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Unrecognized element 'variable(Name=LogsDb)' in section 'targets'
+2025-11-29 15:46:20.9777 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 15:46:20.9777 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 15:46:20.9953 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 15:46:21.0053 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 15:46:21.0298 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 15:46:21.0298 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 15:46:21.0846 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:46:21.0846 Info Closing old configuration.
+2025-11-29 15:46:21.1133 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:46:41.6226 Error DatabaseTarget(Name=db): Error when writing to database. Exception: Microsoft.Data.SqlClient.SqlException (0x80131904): Conversion failed when converting date and/or time from character string.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String methodName)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at NLog.Targets.DatabaseTarget.ExecuteDbCommandWithParameters(LogEventInfo logEvent, IDbConnection dbConnection, IDbTransaction dbTransaction)
+   at NLog.Targets.DatabaseTarget.WriteLogEventSuppressTransactionScope(LogEventInfo logEvent, String connectionString)
+ClientConnectionId:3daa5cc2-7499-4f37-aa47-09ec38840993
+Error Number:241,State:1,Class:16
+2025-11-29 15:47:55.6358 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Unrecognized element 'variable(Name=LogsDb)' in section 'targets'
+2025-11-29 15:47:55.7094 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 15:47:55.7094 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 15:47:55.7246 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 15:47:55.7352 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 15:47:55.7982 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 15:47:55.7982 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 15:47:55.8725 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:47:55.8725 Info Closing old configuration.
+2025-11-29 15:47:55.8906 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:48:21.0761 Warn Error has been raised. Exception: NLog.NLogConfigurationException: Unrecognized element 'variable(Name=LogsDb)' in section 'targets'
+2025-11-29 15:48:21.1280 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 15:48:21.1280 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 15:48:21.1280 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 15:48:21.1433 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 15:48:21.1563 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 15:48:21.1563 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 15:48:21.2052 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:48:42.6813 Info Closing old configuration.
+2025-11-29 15:48:42.7075 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:49:19.5459 Error DatabaseTarget(Name=db): Error when writing to database. Exception: Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - Bilinen böyle bir ana bilgisayar yok.)
+ ---> System.ComponentModel.Win32Exception (11001): Bilinen böyle bir ana bilgisayar yok.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at NLog.Targets.DatabaseTarget.OpenConnection(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.EnsureConnectionOpen(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.WriteLogEventSuppressTransactionScope(LogEventInfo logEvent, String connectionString)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:11001,State:0,Class:20
+2025-11-29 15:52:57.0543 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 15:52:57.0729 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 15:52:57.0827 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 15:52:57.0827 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 15:52:57.1085 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 15:52:57.1085 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 15:52:57.1412 Warn DatabaseTarget(Name=db): DbConnectionStringBuilder failed to parse ConnectionString Exception: System.ArgumentException: Format of the initialization string does not conform to specification starting at index 0.
+   at System.Data.Common.DbConnectionOptions.GetKeyValuePair(String connectionString, Int32 currentPosition, StringBuilder buffer, Boolean useOdbcRules, String& keyname, String& keyvalue)
+   at System.Data.Common.DbConnectionOptions.ParseInternal(Dictionary`2 parsetable, String connectionString, Boolean buildChain, Dictionary`2 synonyms, Boolean firstKey)
+   at System.Data.Common.DbConnectionOptions..ctor(String connectionString, Dictionary`2 synonyms, Boolean useOdbcRules)
+   at System.Data.Common.DbConnectionStringBuilder.set_ConnectionString(String value)
+   at NLog.Targets.DatabaseTarget.InitConnectionString(String providerName)
+2025-11-29 15:52:57.2010 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:53:00.5046 Info Closing old configuration.
+2025-11-29 15:53:00.5204 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 15:53:31.9637 Error DatabaseTarget(Name=db): Error when writing to database. Exception: Microsoft.Data.SqlClient.SqlException (0x80131904): A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: TCP Provider, error: 0 - Bilinen böyle bir ana bilgisayar yok.)
+ ---> System.ComponentModel.Win32Exception (11001): Bilinen böyle bir ana bilgisayar yok.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.Connect(ServerInfo serverInfo, SqlInternalConnectionTds connHandler, Boolean ignoreSniOpenTimeout, Int64 timerExpire, SqlConnectionString connectionOptions, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at Microsoft.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry, SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open(SqlConnectionOverrides overrides)
+   at Microsoft.Data.SqlClient.SqlConnection.Open()
+   at NLog.Targets.DatabaseTarget.OpenConnection(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.EnsureConnectionOpen(String connectionString, LogEventInfo logEventInfo)
+   at NLog.Targets.DatabaseTarget.WriteLogEventSuppressTransactionScope(LogEventInfo logEvent, String connectionString)
+ClientConnectionId:00000000-0000-0000-0000-000000000000
+Error Number:11001,State:0,Class:20
+2025-11-29 16:14:28.7613 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 16:14:28.7797 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 16:14:28.7889 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 16:14:28.7978 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 16:14:28.8202 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 16:14:28.8202 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 16:14:28.8808 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 16:14:46.6667 Info Closing old configuration.
+2025-11-29 16:14:46.6827 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 16:31:45.4277 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 16:31:45.4452 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 16:31:45.4528 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 16:31:45.4528 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 16:31:45.4785 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 16:31:45.4785 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 16:31:45.5343 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 16:31:47.8150 Info Closing old configuration.
+2025-11-29 16:31:47.8328 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:05:53.3694 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 17:05:53.3785 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 17:05:53.3785 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:05:53.3785 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:05:53.3785 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 17:05:53.3909 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 17:05:53.3909 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 17:05:53.3909 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 17:05:53.4132 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:05:53.4211 Info Closing old configuration.
+2025-11-29 17:05:53.4211 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:05:53.9177 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 17:05:53.9177 Info LogFactory has been disposed.
+2025-11-29 17:05:57.3356 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 17:05:57.3451 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 17:05:57.3451 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:05:57.3451 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:05:57.3451 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 17:05:57.3451 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 17:05:57.3679 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 17:05:57.3679 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 17:05:57.3796 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:05:57.3796 Info Closing old configuration.
+2025-11-29 17:05:57.3928 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:06:01.8002 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 17:06:01.8002 Info LogFactory has been disposed.
+2025-11-29 17:06:44.9364 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 17:06:44.9455 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 17:06:44.9455 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:06:44.9455 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:06:44.9534 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 17:06:44.9534 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 17:06:44.9693 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 17:06:44.9693 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 17:06:44.9873 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:06:44.9873 Info Closing old configuration.
+2025-11-29 17:06:44.9873 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:06:46.0056 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 17:06:46.0056 Info LogFactory has been disposed.
+2025-11-29 17:07:17.2048 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 17:07:17.2048 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 17:07:17.2191 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:07:17.2191 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:07:17.2191 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 17:07:17.2191 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 17:07:17.2373 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 17:07:17.2373 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 17:07:17.2551 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:07:17.2551 Info Closing old configuration.
+2025-11-29 17:07:17.2551 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:07:19.3800 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 17:07:19.3800 Info LogFactory has been disposed.
+2025-11-29 17:08:10.2685 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 17:08:10.2889 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 17:08:10.2889 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:08:10.2990 Warn Error has been raised. Exception: NLog.NLogConfigurationException: 'DateLayoutRenderer' has same property 'Format=' assigned twice
+2025-11-29 17:08:10.2990 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 17:08:10.2990 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 17:08:10.3271 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 17:08:10.3271 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 17:08:10.3854 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:08:10.3854 Info Closing old configuration.
+2025-11-29 17:08:10.4008 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:09:23.4503 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 17:09:23.4665 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 17:09:23.4745 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 17:09:23.4745 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 17:09:23.4990 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 17:09:23.4996 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 17:09:23.5548 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 17:09:23.5548 Info Closing old configuration.
+2025-11-29 17:09:23.5706 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 19:58:11.2207 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 19:58:11.2207 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 19:58:11.2360 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 19:58:11.2360 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 19:58:11.2520 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 19:58:11.2520 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 19:58:11.2709 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 19:58:11.2709 Info Closing old configuration.
+2025-11-29 19:58:11.2709 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 19:58:12.1596 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 19:58:12.1596 Info LogFactory has been disposed.
+2025-11-29 20:02:46.6992 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 20:02:46.7083 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 20:02:46.7083 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 20:02:46.7083 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 20:02:46.7287 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 20:02:46.7287 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 20:02:46.7403 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 20:02:46.7403 Info Closing old configuration.
+2025-11-29 20:02:46.7537 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 20:02:47.6588 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 20:02:47.6588 Info LogFactory has been disposed.
+2025-11-29 20:03:14.4086 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 20:03:14.4086 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 20:03:14.4225 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 20:03:14.4225 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 20:03:14.4387 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 20:03:14.4387 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 20:03:14.4592 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 20:03:14.4592 Info Closing old configuration.
+2025-11-29 20:03:14.4592 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 20:03:16.4519 Info AppDomain Shutting down. LogFactory closing...
+2025-11-29 20:03:16.4544 Info LogFactory has been disposed.
+2025-11-29 20:03:26.4761 Info Registered target NLog.Targets.FileTarget(Name=logfile)
+2025-11-29 20:03:26.5096 Info Registered target NLog.Targets.FileTarget(Name=jsonFile)
+2025-11-29 20:03:26.5202 Info Registered target NLog.Targets.DatabaseTarget(Name=db)
+2025-11-29 20:03:26.5202 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2025-11-29 20:03:26.5588 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: logfile
+2025-11-29 20:03:26.5588 Warn Unused target detected. Add a rule for this target to the configuration. TargetName: jsonFile
+2025-11-29 20:03:26.6457 Info Configuration initialized: TargetNames=db, ConfigItems=50, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
+2025-11-29 20:03:26.6457 Info Closing old configuration.
+2025-11-29 20:03:26.6849 Info Configuration initialized: TargetNames=db, ConfigItems=52, AutoReload=true, FilePath=C:\Users\SerkanOzakdag\source\repos\BookStoreCleanArchitecture\src\BookStore.WebApi\nlog.config
