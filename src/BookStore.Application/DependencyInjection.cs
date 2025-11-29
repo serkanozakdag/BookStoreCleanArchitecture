@@ -9,7 +9,7 @@ namespace BookStore.Application
         {
             // Register application services here
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));
-
+            services.AddAutoMapper(typeof(BookProfile));
             return services;
         }
     }

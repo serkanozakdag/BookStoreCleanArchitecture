@@ -1,22 +1,26 @@
-﻿using BookStore.Application.Common.Interfaces.EfCore;
+﻿using AutoMapper;
+using BookStore.Application.Common.Interfaces.EfCore;
+using BookStore.Application.DataTransferObjects;
 using BookStore.Domain.Entities;
 using MediatR;
 
 namespace BookStore.Application.Features.Books.Queries
 {
-    public class GetAllBooksQueryHandler : IRequestHandler<GetAllBooksQuery, IEnumerable<Book>>
+    public class GetAllBooksQueryHandler : IRequestHandler<GetAllBooksQuery, IEnumerable<BookDto?>>
     {
-        private IRepositoryManager _manager;
+        private readonly IRepositoryManager _manager;
+        private readonly IMapper _mapper;
 
-        public GetAllBooksQueryHandler(IRepositoryManager manager)
+        public GetAllBooksQueryHandler(IRepositoryManager manager, IMapper mapper)
         {
             _manager = manager;
+            _mapper = mapper;
         }
 
-        public async Task<IEnumerable<Book>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
+        public async Task<IEnumerable<BookDto?>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
         {
-
-            return await _manager.Book.GetAllBooksAsync(request.TrackChange);
+            var entities = await _manager.Book.GetAllBooksAsync(request.TrackChange);
+            return _mapper.Map<IEnumerable<BookDto?>>(entities);
 
         }
     }

@@ -1,26 +1,30 @@
-﻿using BookStore.Application.Common.Exceptions;
+﻿using AutoMapper;
+using BookStore.Application.Common.Exceptions;
 using BookStore.Application.Common.Interfaces.EfCore;
-using BookStore.Domain.Entities;
+using BookStore.Application.DataTransferObjects;
 using MediatR;
 
 namespace BookStore.Application.Features.Books.Queries
 {
-    public class GetOneBookByIdQueryHandler : IRequestHandler<GetOneBookByIdQuery, Book?>
+    public class GetOneBookByIdQueryHandler : IRequestHandler<GetOneBookByIdQuery, BookDto?>
     {
         private readonly IRepositoryManager _manager;
+        private readonly IMapper _mapper;
 
-        public GetOneBookByIdQueryHandler(IRepositoryManager manager)
+        public GetOneBookByIdQueryHandler(IRepositoryManager manager, IMapper mapper)
         {
             _manager = manager;
+            _mapper = mapper;
         }
 
-        public async Task<Book?> Handle(GetOneBookByIdQuery request, CancellationToken cancellationToken)
+        public async Task<BookDto?> Handle(GetOneBookByIdQuery request, CancellationToken cancellationToken)
         {
-            var book = await _manager.Book.GetOneBookByIdAsync(request.Id, request.TrackChange);
-            
-            if (book is null)
+            var entity = await _manager.Book.GetOneBookByIdAsync(request.Id, request.TrackChange);
+
+            if (entity is null)
                 throw new BookNotFoundException(request.Id);
-            return  book;
+
+            return _mapper.Map<BookDto?>(entity);
 
         }
     }

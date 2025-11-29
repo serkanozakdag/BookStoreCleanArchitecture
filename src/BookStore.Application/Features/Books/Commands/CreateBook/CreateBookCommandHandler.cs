@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Common.Interfaces.EfCore;
+﻿using AutoMapper;
+using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Domain.Entities;
 using MediatR;
 
@@ -8,24 +9,22 @@ namespace BookStore.Application.Features.Books.Commands.CreateBook
     public class CreateBookCommandHandler : IRequestHandler<CreateBookCommand, Book>
     {
         private readonly IRepositoryManager _manager;
-        public CreateBookCommandHandler(IRepositoryManager manager)
+        private readonly IMapper _mapper;
+        public CreateBookCommandHandler(IRepositoryManager manager, IMapper mapper)
         {
             _manager = manager;
+            _mapper = mapper;
         }
         public async Task<Book> Handle(CreateBookCommand request, CancellationToken cancellationToken)
         {
-            var entity = new Book
-            {
-                Price = request.Price,
-                Title = request.Title
-            };
+            if (request is null)
+                throw new ArgumentNullException(nameof(request));
 
-            if (request.Title is null)
-                throw new ArgumentNullException(nameof(entity));
+            var book = _mapper.Map<Book>(request);
 
-            _manager.Book.CreateOneBook(entity);
+            _manager.Book.CreateOneBook(book);
             await _manager.SaveAsync();
-            return entity;
+            return book;
         }
     }
 }
