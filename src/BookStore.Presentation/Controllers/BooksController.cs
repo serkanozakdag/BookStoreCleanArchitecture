@@ -31,89 +31,55 @@ namespace BookStore.Presentation.Controllers
         [HttpGet("{id:int}")]
         public async Task<IActionResult> GetOneBook([FromRoute(Name = "id")] int id)
         {
-            try
-            {
-                var book = await _mediator
-                    .Send(new GetOneBookByIdQuery { Id = id, TrackChange = false });
+            var book = await _mediator
+                .Send(new GetOneBookByIdQuery { Id = id, TrackChange = false });
 
-                if (book is null)
-                    return NotFound(); //404
+            if (book is null)
+                return NotFound(); //404
 
-                return Ok(book);
-            }
-            catch (Exception ex)
-            {
-                throw new Exception(ex.Message);
-            }
+            return Ok(book);
 
         }
 
         [HttpPost]
         public async Task<IActionResult> CreateOneBook([FromBody] CreateBookCommand book)
         {
-            try
-            {
-                if (book is null)
-                    return BadRequest(); // 400 
+            if (book is null)
+                return BadRequest(); // 400 
 
-                await _mediator.Send(book);
+            await _mediator.Send(book);
 
-                return StatusCode(201, book);
-            }
-            catch (Exception ex)
-            {
-                return BadRequest(ex.Message);
-            }
+            return StatusCode(201, book);
         }
 
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdateOneBook([FromRoute(Name = "id")] int id,
            [FromBody] UpdateBookCommand command)
         {
-            try
-            {
-                var fixedCommand = command with { Id = id };
+            var fixedCommand = command with { Id = id };
 
-                if (command is null)
-                    return BadRequest(); // 400 
-                await _mediator.Send(fixedCommand);
+            if (command is null)
+                return BadRequest(); // 400 
 
-                return NoContent(); // 204
-            }
-            catch (Exception ex)
-            {
-                throw new Exception(ex.Message);
-            }
+            await _mediator.Send(fixedCommand);
+
+            return NoContent(); // 204
+
         }
 
         [HttpDelete("{id:int}")]
         public async Task<IActionResult> DeleteOneBook([FromRoute(Name = "id")] int id)
         {
-            try
-            {
-                await _mediator.Send(new DeleteBookCommand(id));
-                return NoContent();
-            }
-            catch (Exception ex)
-            {
-                throw new Exception(ex.Message);
-            }
-
+            await _mediator.Send(new DeleteBookCommand(id));
+            return NoContent();
         }
 
         [HttpPatch("{id:int}")]
         public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, [FromBody] JsonPatchDocument<Book?> bookPatch)
         {
-            try
-            {
-                await _mediator.Send(new UpdatePatchBookCommand { Id = id, BookPatch = bookPatch, TrackChange = false });
+            await _mediator.Send(new UpdatePatchBookCommand { Id = id, BookPatch = bookPatch, TrackChange = false });
 
-                return NoContent(); // 204
-            }
-            catch (Exception ex)
-            {
-                throw new Exception(ex.Message);
-            }
+            return NoContent(); // 204
         }
     }
 }

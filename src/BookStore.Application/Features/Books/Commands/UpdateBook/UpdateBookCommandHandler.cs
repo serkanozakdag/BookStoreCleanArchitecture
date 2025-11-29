@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Common.Interfaces;
+﻿using BookStore.Application.Common.Exceptions;
+using BookStore.Application.Common.Interfaces;
 using BookStore.Application.Common.Interfaces.EfCore;
 using MediatR;
 
@@ -22,12 +23,7 @@ namespace BookStore.Application.Features.Books.Commands.UpdateBook
 
 
             if (entity is null)
-            {
-                string errorMessage = $"Book with id:{request.Id} could not found.";
-                _logger.LogInfo(errorMessage);
-                throw new Exception(errorMessage);
-            }
-
+                throw new BookNotFoundException(request.Id);
 
             entity.Title = request.Title;
             entity.Price = request.Price;

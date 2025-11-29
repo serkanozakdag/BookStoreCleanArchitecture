@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Common.Interfaces;
+﻿using BookStore.Application.Common.Exceptions;
+using BookStore.Application.Common.Interfaces;
 using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Domain.Entities;
 using MediatR;
@@ -21,11 +22,7 @@ namespace BookStore.Application.Features.Books.Commands.UpdatePatchBook
             var entity = await _manager.Book.GetOneBookByIdAsync(request.Id, request.TrackChange);
 
             if (entity is null)
-            {
-                string errorMessage = $"Book with id:{request.Id} could not found.";
-                _logger.LogError(errorMessage);
-                throw new Exception(errorMessage);
-            }
+                throw new BookNotFoundException(request.Id);
 
 
             request.BookPatch?.ApplyTo(entity);
@@ -39,7 +36,7 @@ namespace BookStore.Application.Features.Books.Commands.UpdatePatchBook
         {
             var entity = await _manager.Book.GetOneBookByIdAsync(id, trackChanges);
             if (entity is null)
-                throw new Exception($"Book with id:{id} could not found.");
+                throw new BookNotFoundException(id);
 
             entity.Title = book.Title;
             entity.Price = book.Price;
