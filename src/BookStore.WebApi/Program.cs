@@ -2,20 +2,26 @@ using BookStore.Application;
 using BookStore.Application.Common.Interfaces;
 using BookStore.Infrastructure;
 using BookStore.Persistence;
+using BookStore.Presentation.Controllers;
 using BookStore.WebApi.Extensions;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
 builder.Services.AddControllers(
-    config => {
+    config => 
+    {
         config.RespectBrowserAcceptHeader = true;
         config.ReturnHttpNotAcceptable = true;
+
     }).AddXmlDataContractSerializerFormatters()
+    .AddCustomCsvFormatter()
+    .AddApplicationPart(typeof(BooksController).Assembly)
     .AddNewtonsoftJson();
+
 builder.Services.AddOpenApi("api");
+
+
 
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
