@@ -1,11 +1,11 @@
-﻿using BookStore.Domain.Entities;
+﻿using BookStore.Application.DataTransferObjects;
+using BookStore.Domain.Entities;
 using MediatR;
 
 namespace BookStore.Application.Features.Books.Commands.CreateBook
 {
 
-    public record CreateBookCommand : BooksCommandForManipulation, IRequest<Book>
+    public record CreateBookCommand : BooksCommand, IRequest<BookDtoForInsertion>
     {
-
     }
 }

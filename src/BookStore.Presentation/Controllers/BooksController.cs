@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Features.Books.Commands.CreateBook;
+﻿using BookStore.Application.Features.Books.Commands;
+using BookStore.Application.Features.Books.Commands.CreateBook;
 using BookStore.Application.Features.Books.Commands.DeleteBook;
 using BookStore.Application.Features.Books.Commands.UpdateBook;
 using BookStore.Application.Features.Books.Commands.UpdatePatchBook;
@@ -42,14 +43,20 @@ namespace BookStore.Presentation.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> CreateOneBook([FromBody] CreateBookCommand book)
+        public async Task<IActionResult> CreateOneBook([FromBody] CreateBookCommand bookCommand)
         {
-            if (book is null)
+            if (bookCommand is null)
                 return BadRequest(); // 400 
 
-            await _mediator.Send(book);
+            var bookValidate = await _mediator.Send(bookCommand);
 
-            return StatusCode(201, book);
+            TryValidateModel(bookValidate);
+
+            if (!ModelState.IsValid)
+                return UnprocessableEntity(ModelState); // 422
+
+
+            return StatusCode(201);
         }
 
         [HttpPut("{id:int}")]

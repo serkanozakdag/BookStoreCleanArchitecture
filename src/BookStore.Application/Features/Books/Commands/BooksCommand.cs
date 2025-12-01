@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BookStore.Application.Features.Books.Commands
 {
-    public abstract record BooksCommandForManipulation
+    public abstract record BooksCommand
     {
         public String? Title { get; init; }
         public decimal Price { get; init; }
