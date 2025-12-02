@@ -61,14 +61,18 @@ namespace BookStore.Presentation.Controllers
 
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdateOneBook([FromRoute(Name = "id")] int id,
-           [FromBody] UpdateBookCommand command)
+           [FromBody] UpdateBookCommand bookCommand)
         {
-            var fixedCommand = command with { Id = id };
+            //var fixedCommand = bookCommand with { Id = id };
 
-            if (command is null)
+            if (bookCommand is null)
                 return BadRequest(); // 400 
 
-            await _mediator.Send(fixedCommand);
+            var bookValidate = await _mediator.Send(bookCommand);
+            TryValidateModel(bookValidate);
+
+            if (!ModelState.IsValid)
+                return UnprocessableEntity(ModelState); // 422
 
             return NoContent(); // 204
 

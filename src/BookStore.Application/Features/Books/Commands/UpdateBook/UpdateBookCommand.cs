@@ -1,11 +1,10 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using BookStore.Application.DataTransferObjects;
 using MediatR;
 
 namespace BookStore.Application.Features.Books.Commands.UpdateBook
 {
-    public record UpdateBookCommand : BooksCommand, IRequest
+    public record UpdateBookCommand : BooksCommand, IRequest<BookDtoForUpdate>
     {
-        [Required]
         public int Id { get; init; }
     }
 }

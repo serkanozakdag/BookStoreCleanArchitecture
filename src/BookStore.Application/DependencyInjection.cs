@@ -17,7 +17,9 @@ namespace BookStore.Application
 
             services.AddFluentValidationAutoValidation()
                   .AddFluentValidationClientsideAdapters();
+            
             services.AddTransient<IValidator<BookDtoForInsertion>, BookValidationForInsertion>();
+            services.AddTransient<IValidator<BookDtoForUpdate>, BookValidationForUpdate>();
             return services;
         }
     }

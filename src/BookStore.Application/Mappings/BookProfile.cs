@@ -14,8 +14,12 @@ public class BookProfile : Profile
         CreateMap<UpdateBookCommand, Book>();
         CreateMap<CreateBookCommand, Book>();
 
+        // Create Command Mappings
         CreateMap<CreateBookCommand, BookDtoForInsertion>();
-
         CreateMap<BookDtoForInsertion, Book>();
+        
+        // Update Command Mappings
+        CreateMap<UpdateBookCommand, BookDtoForUpdate>();
+        CreateMap<Book, BookDtoForUpdate>();
     }
 }
