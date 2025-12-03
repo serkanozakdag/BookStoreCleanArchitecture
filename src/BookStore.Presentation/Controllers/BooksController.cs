@@ -88,7 +88,12 @@ namespace BookStore.Presentation.Controllers
         [HttpPatch("{id:int}")]
         public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, [FromBody] JsonPatchDocument<Book?> bookPatch)
         {
-            await _mediator.Send(new UpdatePatchBookCommand { Id = id, BookPatch = bookPatch, TrackChange = false });
+            var bookValidate = await _mediator.Send(new UpdatePatchBookCommand { Id = id, BookPatch = bookPatch, TrackChange = false });
+
+            TryValidateModel(bookValidate);
+
+            if (!ModelState.IsValid)
+                return UnprocessableEntity(ModelState); // 422
 
             return NoContent(); // 204
         }
