@@ -8,18 +8,15 @@ public class BookProfile : Profile
 {
     public BookProfile()
     {
+        // Query Mapping
         CreateMap<Book, BookDto>();
         CreateMap<BookDto, Book>();
 
+        // Update Command Mapping
         CreateMap<UpdateBookCommand, Book>();
-        CreateMap<CreateBookCommand, Book>();
-
-        // Create Command Mappings
-        CreateMap<CreateBookCommand, BookDtoForInsertion>();
-        CreateMap<BookDtoForInsertion, Book>();
         
-        // Update Command Mappings
-        CreateMap<UpdateBookCommand, BookDtoForUpdate>();
-        CreateMap<Book, BookDtoForUpdate>();
+        // Create Command Mappings
+        CreateMap<CreateBookCommand, BookDto>();
+
     }
 }

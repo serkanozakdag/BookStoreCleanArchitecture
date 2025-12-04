@@ -5,7 +5,7 @@ using MediatR;
 namespace BookStore.Application.Features.Books.Commands.CreateBook
 {
 
-    public record CreateBookCommand : BooksCommand, IRequest<BookDtoForInsertion>
+    public record CreateBookCommand : BooksCommand, IRequest<BookDto>
     {
     }
 }

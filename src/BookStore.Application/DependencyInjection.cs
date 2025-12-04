@@ -1,8 +1,8 @@
 ﻿using System.Reflection;
 using BookStore.Application.Common.Validators;
-using BookStore.Application.DataTransferObjects;
+using BookStore.Application.Features.Books.Commands;
 using FluentValidation;
-using FluentValidation.AspNetCore;
+using MediatR;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace BookStore.Application
@@ -15,11 +15,18 @@ namespace BookStore.Application
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));
             services.AddAutoMapper(typeof(BookProfile));
 
-            services.AddFluentValidationAutoValidation()
-                  .AddFluentValidationClientsideAdapters();
-            
-            services.AddTransient<IValidator<BookDtoForInsertion>, BookValidationForInsertion>();
-            services.AddTransient<IValidator<BookDtoForUpdate>, BookValidationForUpdate>();
+            //services.AddFluentValidationAutoValidation().AddFluentValidationClientsideAdapters();
+
+            //services.AddTransient<IValidator<CreateBookCommand>, BookValidationForInsertion>();
+            //services.AddTransient<IValidator<UpdateBookCommand>, BookValidationForUpdate>();
+            //services.AddTransient<IValidator<UpdatePatchBookCommand>, BookValidationForPatchUpdate>();
+
+
+            // Abstract Validator ve Abstract Command class'larından  türeyenleri teker teker IoC'ye kaydetmek yerine,buşekilde topluca kaydediyoruz. 
+            // Bu sayede yeni eklenen validator'lar için ayrıca IoC kaydı yapmaya gerek kalmıyor.
+            services.AddValidatorsFromAssemblyContaining<BaseBookValidator<BooksCommand>>();
+            services.AddTransient(typeof(IPipelineBehavior<,>), typeof(ValidationBehavior<,>));
+
             return services;
         }
     }

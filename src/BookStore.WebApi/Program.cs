@@ -8,8 +8,10 @@ using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddOpenApi("api");
+
 builder.Services.AddControllers(
-    config => 
+    config =>
     {
         config.RespectBrowserAcceptHeader = true;
         config.ReturnHttpNotAcceptable = true;
@@ -19,16 +21,11 @@ builder.Services.AddControllers(
     .AddApplicationPart(typeof(BooksController).Assembly)
     .AddNewtonsoftJson();
 
-builder.Services.AddOpenApi("api");
-
-
-
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
 builder.Services.AddBookStoreInfrastructureServices(builder.Configuration);
 
 var app = builder.Build();
-
 
 var logger = app.Services.GetRequiredService<IloggerService>();
 

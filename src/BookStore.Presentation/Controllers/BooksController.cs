@@ -1,5 +1,4 @@
-﻿using BookStore.Application.Features.Books.Commands;
-using BookStore.Application.Features.Books.Commands.CreateBook;
+﻿using BookStore.Application.Features.Books.Commands.CreateBook;
 using BookStore.Application.Features.Books.Commands.DeleteBook;
 using BookStore.Application.Features.Books.Commands.UpdateBook;
 using BookStore.Application.Features.Books.Commands.UpdatePatchBook;
@@ -25,7 +24,8 @@ namespace BookStore.Presentation.Controllers
         [HttpGet]
         public async Task<IActionResult> GetAllBooks()
         {
-            var books = await _mediator.Send(new GetAllBooksQuery { TrackChange = false });
+            var books = await _mediator
+                .Send(new GetAllBooksQuery { TrackChange = false });
             return Ok(books);
         }
 
@@ -48,31 +48,20 @@ namespace BookStore.Presentation.Controllers
             if (bookCommand is null)
                 return BadRequest(); // 400 
 
-            var bookValidate = await _mediator.Send(bookCommand);
+            var bookDto = await _mediator.Send(bookCommand);
 
-            TryValidateModel(bookValidate);
-
-            if (!ModelState.IsValid)
-                return UnprocessableEntity(ModelState); // 422
-
-
-            return StatusCode(201);
+            return StatusCode(201, bookDto);
         }
 
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdateOneBook([FromRoute(Name = "id")] int id,
            [FromBody] UpdateBookCommand bookCommand)
         {
-            //var fixedCommand = bookCommand with { Id = id };
-
             if (bookCommand is null)
                 return BadRequest(); // 400 
 
-            var bookValidate = await _mediator.Send(bookCommand);
-            TryValidateModel(bookValidate);
-
-            if (!ModelState.IsValid)
-                return UnprocessableEntity(ModelState); // 422
+            var fixedCommand = bookCommand with { Id = id };
+            await _mediator.Send(fixedCommand);
 
             return NoContent(); // 204
 
@@ -86,14 +75,18 @@ namespace BookStore.Presentation.Controllers
         }
 
         [HttpPatch("{id:int}")]
-        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, [FromBody] JsonPatchDocument<Book?> bookPatch)
+        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, 
+            [FromBody] JsonPatchDocument<Book?> bookPatch)
         {
-            var bookValidate = await _mediator.Send(new UpdatePatchBookCommand { Id = id, BookPatch = bookPatch, TrackChange = false });
+            if (bookPatch is null)
+                return BadRequest(); // 400
 
-            TryValidateModel(bookValidate);
-
-            if (!ModelState.IsValid)
-                return UnprocessableEntity(ModelState); // 422
+            await _mediator.Send(new UpdatePatchBookCommand
+            {
+                Id = id,
+                BookPatch = bookPatch,
+                TrackChange = false
+            });
 
             return NoContent(); // 204
         }
