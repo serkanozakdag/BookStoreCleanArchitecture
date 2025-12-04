@@ -19,10 +19,7 @@ namespace BookStore.Application.Features.Books.Commands.CreateBook
         }
 
         public async Task<BookDto> Handle(CreateBookCommand request, CancellationToken cancellationToken)
-        {
-            if (request is null)
-                throw new ArgumentNullException(nameof(request));
-
+        {   
             var bookDto = _mapper.Map<BookDto>(request);
             _manager.Book.CreateOneBook(_mapper.Map<Book>(bookDto));
             await _manager.SaveAsync();

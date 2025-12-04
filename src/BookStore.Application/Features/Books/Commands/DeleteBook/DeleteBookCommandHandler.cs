@@ -1,4 +1,4 @@
-﻿using BookStore.Application.Common.Exceptions;
+﻿using BookStore.Application.Common.Interfaces;
 using BookStore.Application.Common.Interfaces.EfCore;
 using MediatR;
 
@@ -7,20 +7,17 @@ namespace BookStore.Application.Features.Books.Commands.DeleteBook
     public class DeleteBookCommandHandler : IRequestHandler<DeleteBookCommand, Unit>
     {
         private readonly IRepositoryManager _manager;
+        private readonly IBookLookupService _lookup;
 
-        public DeleteBookCommandHandler(IRepositoryManager manager)
+        public DeleteBookCommandHandler(IRepositoryManager manager, IBookLookupService lookup)
         {
             _manager = manager;
+            _lookup = lookup;
         }
 
         public async Task<Unit> Handle(DeleteBookCommand request, CancellationToken cancellationToken)
         {
-
-            // check entity 
-            var entity = await _manager.Book.GetOneBookByIdAsync(request.id, false);
-
-            if (entity is null)
-                throw new BookNotFoundException(request.id);
+            var entity = await _lookup.GetOneBookAndCheckExists(request.id, false);
 
             _manager.Book.DeleteOneBook(entity);
             await _manager.SaveAsync(); ;

@@ -1,4 +1,5 @@
 ﻿using BookStore.Application.Common.Exceptions;
+using BookStore.Application.Common.Interfaces;
 using BookStore.Application.Common.Interfaces.EfCore;
 using MediatR;
 
@@ -7,18 +8,17 @@ namespace BookStore.Application.Features.Books.Commands.UpdatePatchBook
     public record UpdatePatchBookCommandHandler : IRequestHandler<UpdatePatchBookCommand, Unit>
     {
         private readonly IRepositoryManager _manager;
+        private readonly IBookLookupService _lookup;
 
-        public UpdatePatchBookCommandHandler(IRepositoryManager manager)
+        public UpdatePatchBookCommandHandler(IRepositoryManager manager, IBookLookupService lookup)
         {
             _manager = manager;
+            _lookup = lookup;
         }
 
         public async Task<Unit> Handle(UpdatePatchBookCommand request, CancellationToken cancellationToken)
         {
-            var entity = await _manager.Book.GetOneBookByIdAsync(request.Id, request.TrackChange);
-
-            if (entity is null)
-                throw new BookNotFoundException(request.Id);
+            var entity = await _lookup.GetOneBookAndCheckExists(request.Id,request.TrackChange);
 
             request.BookPatch?.ApplyTo(entity);
 

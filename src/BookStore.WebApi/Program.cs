@@ -24,6 +24,7 @@ builder.Services.AddControllers(
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
 builder.Services.AddBookStoreInfrastructureServices(builder.Configuration);
+builder.Services.ConfigureActionFilter();
 
 var app = builder.Build();
 

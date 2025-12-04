@@ -1,4 +1,6 @@
 ﻿using System.Reflection;
+using BookStore.Application.Common.Interfaces;
+using BookStore.Application.Common.Services;
 using BookStore.Application.Common.Validators;
 using BookStore.Application.Features.Books.Commands;
 using FluentValidation;
@@ -14,6 +16,7 @@ namespace BookStore.Application
             // Register application services here
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));
             services.AddAutoMapper(typeof(BookProfile));
+            services.AddScoped<IBookLookupService, BookLookupService>();
 
             //services.AddFluentValidationAutoValidation().AddFluentValidationClientsideAdapters();
 

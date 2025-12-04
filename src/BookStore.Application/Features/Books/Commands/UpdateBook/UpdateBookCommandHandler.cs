@@ -11,25 +11,22 @@ namespace BookStore.Application.Features.Books.Commands.UpdateBook
     {
         private readonly IRepositoryManager _manager;
         private readonly IMapper _mapper;
+        private readonly IBookLookupService _lookup;
 
-        public UpdateBookCommandHandler(IRepositoryManager manager, IMapper mapper)
+        public UpdateBookCommandHandler(IRepositoryManager manager, IMapper mapper, IBookLookupService lookup)
         {
             _manager = manager;
             _mapper = mapper;
+            _lookup = lookup;
         }
 
         public async Task<Unit> Handle(UpdateBookCommand request, CancellationToken cancellationToken)
         {
-
-            var entity = await _manager.Book.GetOneBookByIdAsync(request.Id, request.TrackChange);
-
-            if (entity is null)
-                throw new BookNotFoundException(request.Id);
-
-            entity = _mapper.Map<Book>(request);
-            _manager.Book.Update(entity);
+            var entity = await _lookup.GetOneBookAndCheckExists(request.Id,request.TrackChange);
+                entity = _mapper.Map<Book>(request);
+                         _manager.Book.Update(entity);
+            
             await _manager.SaveAsync();
-
             return Unit.Value;
         }
     }

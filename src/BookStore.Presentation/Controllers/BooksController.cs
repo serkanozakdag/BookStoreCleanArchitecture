@@ -7,9 +7,11 @@ using BookStore.Domain.Entities;
 using MediatR;
 using Microsoft.AspNetCore.JsonPatch;
 using Microsoft.AspNetCore.Mvc;
+using Presentation.ActionFilters;
 
 namespace BookStore.Presentation.Controllers
 {
+    [ServiceFilter(typeof(LogFilterAttribute))]
     [ApiController]
     [Route("api/books")]
     public class BooksController : ControllerBase
@@ -29,6 +31,7 @@ namespace BookStore.Presentation.Controllers
             return Ok(books);
         }
 
+
         [HttpGet("{id:int}")]
         public async Task<IActionResult> GetOneBook([FromRoute(Name = "id")] int id)
         {
@@ -42,6 +45,7 @@ namespace BookStore.Presentation.Controllers
 
         }
 
+        
         [HttpPost]
         public async Task<IActionResult> CreateOneBook([FromBody] CreateBookCommand bookCommand)
         {
@@ -53,6 +57,7 @@ namespace BookStore.Presentation.Controllers
             return StatusCode(201, bookDto);
         }
 
+      
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdateOneBook([FromRoute(Name = "id")] int id,
            [FromBody] UpdateBookCommand bookCommand)
@@ -74,8 +79,9 @@ namespace BookStore.Presentation.Controllers
             return NoContent();
         }
 
+       
         [HttpPatch("{id:int}")]
-        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id, 
+        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id,
             [FromBody] JsonPatchDocument<Book?> bookPatch)
         {
             if (bookPatch is null)
