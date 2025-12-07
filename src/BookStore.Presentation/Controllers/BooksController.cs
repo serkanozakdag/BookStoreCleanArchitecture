@@ -24,10 +24,11 @@ namespace BookStore.Presentation.Controllers
         }
 
         [HttpGet]
-        public async Task<IActionResult> GetAllBooks()
+        public async Task<IActionResult> GetAllBooks([FromQuery]GetAllBooksQuery booksQuery)
         {
+            var fixedQuery = booksQuery with { TrackChange = false };
             var books = await _mediator
-                .Send(new GetAllBooksQuery { TrackChange = false });
+                .Send(fixedQuery);
             return Ok(books);
         }
 

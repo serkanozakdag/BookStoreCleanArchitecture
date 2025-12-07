@@ -16,10 +16,11 @@ builder.Services.AddControllers(
         config.RespectBrowserAcceptHeader = true;
         config.ReturnHttpNotAcceptable = true;
 
-    }).AddXmlDataContractSerializerFormatters()
+    }).AddNewtonsoftJson()
+    .AddXmlDataContractSerializerFormatters()
     .AddCustomCsvFormatter()
-    .AddApplicationPart(typeof(BooksController).Assembly)
-    .AddNewtonsoftJson();
+    .AddApplicationPart(typeof(BooksController).Assembly);
+    
 
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);

@@ -1,4 +1,5 @@
 ﻿using BookStore.Application.Common.Interfaces.EfCore;
+using BookStore.Application.Common.Pagination;
 using BookStore.Domain.Entities;
 using BookStore.Persistence.EF;
 using Microsoft.EntityFrameworkCore;
@@ -14,9 +15,10 @@ namespace BookStore.Persistence.Repositories
         public void CreateOneBook(Book book) => Create(book);
         public void DeleteOneBook(Book book) => Delete(book);
 
-        public async Task<IEnumerable<Book>> GetAllBooksAsync(bool trackChanges)
+        public async Task<IEnumerable<Book>> GetAllBooksAsync(PaginationQuery bookParemeter,bool trackChanges)
         {
             return await FindAll(trackChanges)
+                .ApplyPaginations<Book>(bookParemeter.PageNumber,bookParemeter.PageSize)
                 .OrderBy(b => b.Id)
                 .ToListAsync();
         }

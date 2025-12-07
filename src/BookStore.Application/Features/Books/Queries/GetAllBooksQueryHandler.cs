@@ -19,7 +19,7 @@ namespace BookStore.Application.Features.Books.Queries
 
         public async Task<IEnumerable<BookDto?>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
         {
-            var entities = await _manager.Book.GetAllBooksAsync(request.TrackChange);
+            var entities = await _manager.Book.GetAllBooksAsync(request,request.TrackChange);
             return _mapper.Map<IEnumerable<BookDto?>>(entities);
 
         }
