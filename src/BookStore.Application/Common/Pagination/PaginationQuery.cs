@@ -12,7 +12,7 @@ namespace BookStore.Application.Common.Pagination
 
         public int PageSize 
         { get{ return _pageSize;  }
-            set { _pageSize = _pageSize > 50 ? _pageSize : value; } 
+            set { _pageSize = value > _pageSize? _pageSize: value; } 
         }
         public int PageNumber { get; set; }
     }
