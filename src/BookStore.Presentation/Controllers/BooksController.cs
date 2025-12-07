@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Features.Books.Commands.CreateBook;
+﻿using System.Text.Json;
+using BookStore.Application.Features.Books.Commands.CreateBook;
 using BookStore.Application.Features.Books.Commands.DeleteBook;
 using BookStore.Application.Features.Books.Commands.UpdateBook;
 using BookStore.Application.Features.Books.Commands.UpdatePatchBook;
@@ -24,12 +25,16 @@ namespace BookStore.Presentation.Controllers
         }
 
         [HttpGet]
-        public async Task<IActionResult> GetAllBooks([FromQuery]GetAllBooksQuery booksQuery)
+        public async Task<IActionResult> GetAllBooks([FromQuery] GetAllBooksQuery booksQuery)
         {
             var fixedQuery = booksQuery with { TrackChange = false };
-            var books = await _mediator
+
+            var pagedResult = await _mediator
                 .Send(fixedQuery);
-            return Ok(books);
+
+            Response.Headers.Add("X-Pagination", JsonSerializer.Serialize(pagedResult.PagedMetaData));
+
+            return Ok(pagedResult.Items);
         }
 
 
@@ -46,7 +51,7 @@ namespace BookStore.Presentation.Controllers
 
         }
 
-        
+
         [HttpPost]
         public async Task<IActionResult> CreateOneBook([FromBody] CreateBookCommand bookCommand)
         {
@@ -58,7 +63,7 @@ namespace BookStore.Presentation.Controllers
             return StatusCode(201, bookDto);
         }
 
-      
+
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdateOneBook([FromRoute(Name = "id")] int id,
            [FromBody] UpdateBookCommand bookCommand)
@@ -80,7 +85,7 @@ namespace BookStore.Presentation.Controllers
             return NoContent();
         }
 
-       
+
         [HttpPatch("{id:int}")]
         public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id,
             [FromBody] JsonPatchDocument<Book?> bookPatch)

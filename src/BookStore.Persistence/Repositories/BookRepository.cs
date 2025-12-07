@@ -15,12 +15,25 @@ namespace BookStore.Persistence.Repositories
         public void CreateOneBook(Book book) => Create(book);
         public void DeleteOneBook(Book book) => Delete(book);
 
-        public async Task<IEnumerable<Book>> GetAllBooksAsync(PaginationQuery bookParemeter,bool trackChanges)
+        public async Task<PagedResult<Book>> GetAllBooksAsync(PaginationQuery bookParemeter, bool trackChanges)
         {
-            return await FindAll(trackChanges)
-                .ApplyPaginations<Book>(bookParemeter.PageNumber,bookParemeter.PageSize)
+            var query = FindAll(trackChanges);
+            var paginationBooks = await query
+                .ApplyPaginations<Book>(bookParemeter.PageNumber, bookParemeter.PageSize)
                 .OrderBy(b => b.Id)
                 .ToListAsync();
+            
+            return new PagedResult<Book>
+            {
+                Items = paginationBooks,
+                PagedMetaData = new PagedMetaData
+                {
+                    PageNumber  = bookParemeter.PageNumber,
+                    PageSize    = bookParemeter.PageSize,
+                    TotalCount  = query.Count(),
+                    CurrentPage = bookParemeter.PageNumber
+                }
+            };
         }
 
         public async Task<Book?> GetOneBookByIdAsync(int id, bool trackChanges)

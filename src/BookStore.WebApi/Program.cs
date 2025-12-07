@@ -20,7 +20,8 @@ builder.Services.AddControllers(
     .AddXmlDataContractSerializerFormatters()
     .AddCustomCsvFormatter()
     .AddApplicationPart(typeof(BooksController).Assembly);
-    
+
+builder.Services.ConfigureCors();
 
 builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
@@ -48,6 +49,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseCors("CorsPolicy");
 
 app.UseAuthorization();
 

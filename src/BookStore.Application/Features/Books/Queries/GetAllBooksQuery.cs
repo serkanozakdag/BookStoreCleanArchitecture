@@ -5,9 +5,9 @@ using MediatR;
 namespace BookStore.Application.Features.Books.Queries
 {
 
-    public record GetAllBooksQuery : PaginationQuery, IRequest<IEnumerable<BookDto>>
+    public record GetAllBooksQuery : PaginationQuery, IRequest<PagedResult<BookDto>>
     {
-    
+
         public bool TrackChange { get; init; } = false;
     }
 }

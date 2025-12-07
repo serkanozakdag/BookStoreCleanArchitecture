@@ -5,7 +5,7 @@ namespace BookStore.Application.Common.Interfaces.EfCore
 {
     public interface IBookRepository : IRepositoryBase<Book>
     {
-        Task<IEnumerable<Book>> GetAllBooksAsync(PaginationQuery bookParemeter,bool trackChanges);
+        Task<PagedResult<Book>> GetAllBooksAsync(PaginationQuery bookParemeter,bool trackChanges);
         Task<Book?> GetOneBookByIdAsync(int id, bool trackChanges);
         void CreateOneBook(Book book);
         void UpdateOneBook(Book book);

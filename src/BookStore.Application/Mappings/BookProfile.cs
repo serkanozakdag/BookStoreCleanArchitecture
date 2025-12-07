@@ -1,4 +1,5 @@
 ﻿using AutoMapper;
+using BookStore.Application.Common.Pagination;
 using BookStore.Application.DataTransferObjects;
 using BookStore.Application.Features.Books.Commands.CreateBook;
 using BookStore.Application.Features.Books.Commands.UpdateBook;
@@ -14,9 +15,11 @@ public class BookProfile : Profile
 
         // Update Command Mapping
         CreateMap<UpdateBookCommand, Book>();
-        
+
         // Create Command Mappings
         CreateMap<CreateBookCommand, BookDto>();
+
+        CreateMap<PagedResult<Book>, PagedResult<BookDto>>();
 
     }
 }
