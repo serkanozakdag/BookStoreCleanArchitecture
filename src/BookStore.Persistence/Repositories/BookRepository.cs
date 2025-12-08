@@ -18,9 +18,8 @@ namespace BookStore.Persistence.Repositories
 
         public async Task<PagedResult<Book>> GetAllBooksAsync(BookFilter bookFilter, bool trackChanges)
         {
-            var query = FindByCondition(b=> 
-            ((b.Price >= bookFilter.MinPrice) && 
-            (b.Price<= bookFilter.MaxPrice)),trackChanges); //FindAll(trackChanges);
+            var query = FindAll(trackChanges)
+                .ApplyFilter(bookFilter.MaxPrice,bookFilter.MinPrice);
             
             var paginationBooks = await query
                 .ApplyPaginations<Book>(bookFilter.PageNumber, bookFilter.PageSize)
