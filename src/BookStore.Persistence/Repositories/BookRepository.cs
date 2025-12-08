@@ -1,6 +1,7 @@
 ﻿using BookStore.Application.Common.Filtering;
 using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Application.Common.Pagination;
+using BookStore.Application.Common.Searching;
 using BookStore.Domain.Entities;
 using BookStore.Persistence.EF;
 using Microsoft.EntityFrameworkCore;
@@ -19,8 +20,9 @@ namespace BookStore.Persistence.Repositories
         public async Task<PagedResult<Book>> GetAllBooksAsync(BookFilter bookFilter, bool trackChanges)
         {
             var query = FindAll(trackChanges)
-                .ApplyFilter(bookFilter.MaxPrice,bookFilter.MinPrice);
-            
+                .ApplySerching(bookFilter.SearchTerm)
+                .ApplyFilter(bookFilter.MaxPrice, bookFilter.MinPrice);
+                
             var paginationBooks = await query
                 .ApplyPaginations<Book>(bookFilter.PageNumber, bookFilter.PageSize)
                 .OrderBy(b => b.Id)
@@ -33,7 +35,7 @@ namespace BookStore.Persistence.Repositories
                 {
                     PageNumber  = bookFilter.PageNumber,
                     PageSize    = bookFilter.PageSize,
-                    TotalCount  = query.Count(),
+                    TotalCount  = await query.CountAsync(),
                     CurrentPage = bookFilter.PageNumber
                 }
             };
