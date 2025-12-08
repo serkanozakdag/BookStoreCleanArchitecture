@@ -21,12 +21,14 @@ namespace BookStore.Application.Features.Books.Queries
 
         public async Task<PagedResult<BookDto?>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
         {
-            if (!request.ValidatePriceRange)
-                throw new PriceOutofRangeBadRequestException();
-            
             var bookFilter = _mapper.Map<BookFilter>(request);
+
+            if (!bookFilter.ValidatePriceRange)
+                throw new PriceOutofRangeBadRequestException();
+
+
             var entities = await _manager.Book.GetAllBooksAsync(bookFilter, request.TrackChange);
-            
+
             return _mapper.Map<PagedResult<BookDto?>>(entities);
 
         }

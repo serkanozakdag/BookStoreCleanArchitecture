@@ -2,13 +2,14 @@
 using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Application.Common.Pagination;
 using BookStore.Application.Common.Searching;
+using BookStore.Application.Common.Shorting;
 using BookStore.Domain.Entities;
 using BookStore.Persistence.EF;
 using Microsoft.EntityFrameworkCore;
 
 namespace BookStore.Persistence.Repositories
 {
-    public class BookRepository : RepositoryBase<Book>, IBookRepository
+    public sealed class  BookRepository : RepositoryBase<Book>, IBookRepository
     {
         public BookRepository(RepositoryContext context) : base(context)
         {
@@ -21,13 +22,13 @@ namespace BookStore.Persistence.Repositories
         {
             var query = FindAll(trackChanges)
                 .ApplySerching(bookFilter.SearchTerm)
-                .ApplyFilter(bookFilter.MaxPrice, bookFilter.MinPrice);
-                
+                .ApplyFilter(bookFilter.MaxPrice, bookFilter.MinPrice)
+                .ApplySorting(bookFilter.OrderBy);
+
             var paginationBooks = await query
                 .ApplyPaginations<Book>(bookFilter.PageNumber, bookFilter.PageSize)
-                .OrderBy(b => b.Id)
                 .ToListAsync();
-            
+
             return new PagedResult<Book>
             {
                 Items = paginationBooks,
