@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Common.Interfaces.EfCore;
+﻿using BookStore.Application.Common.Filtering;
+using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Application.Common.Pagination;
 using BookStore.Domain.Entities;
 using BookStore.Persistence.EF;
@@ -15,11 +16,14 @@ namespace BookStore.Persistence.Repositories
         public void CreateOneBook(Book book) => Create(book);
         public void DeleteOneBook(Book book) => Delete(book);
 
-        public async Task<PagedResult<Book>> GetAllBooksAsync(PaginationQuery bookParemeter, bool trackChanges)
+        public async Task<PagedResult<Book>> GetAllBooksAsync(BookFilter bookFilter, bool trackChanges)
         {
-            var query = FindAll(trackChanges);
+            var query = FindByCondition(b=> 
+            ((b.Price >= bookFilter.MinPrice) && 
+            (b.Price<= bookFilter.MaxPrice)),trackChanges); //FindAll(trackChanges);
+            
             var paginationBooks = await query
-                .ApplyPaginations<Book>(bookParemeter.PageNumber, bookParemeter.PageSize)
+                .ApplyPaginations<Book>(bookFilter.PageNumber, bookFilter.PageSize)
                 .OrderBy(b => b.Id)
                 .ToListAsync();
             
@@ -28,10 +32,10 @@ namespace BookStore.Persistence.Repositories
                 Items = paginationBooks,
                 PagedMetaData = new PagedMetaData
                 {
-                    PageNumber  = bookParemeter.PageNumber,
-                    PageSize    = bookParemeter.PageSize,
+                    PageNumber  = bookFilter.PageNumber,
+                    PageSize    = bookFilter.PageSize,
                     TotalCount  = query.Count(),
-                    CurrentPage = bookParemeter.PageNumber
+                    CurrentPage = bookFilter.PageNumber
                 }
             };
         }

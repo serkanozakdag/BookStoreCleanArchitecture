@@ -1,4 +1,6 @@
 ﻿using AutoMapper;
+using BookStore.Application.Common.Exceptions;
+using BookStore.Application.Common.Filtering;
 using BookStore.Application.Common.Interfaces.EfCore;
 using BookStore.Application.Common.Pagination;
 using BookStore.Application.DataTransferObjects;
@@ -19,7 +21,12 @@ namespace BookStore.Application.Features.Books.Queries
 
         public async Task<PagedResult<BookDto?>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
         {
-            var entities = await _manager.Book.GetAllBooksAsync(request, request.TrackChange);
+            if (!request.ValidatePriceRange)
+                throw new PriceOutofRangeBadRequestException();
+            
+            var bookFilter = _mapper.Map<BookFilter>(request);
+            var entities = await _manager.Book.GetAllBooksAsync(bookFilter, request.TrackChange);
+            
             return _mapper.Map<PagedResult<BookDto?>>(entities);
 
         }
