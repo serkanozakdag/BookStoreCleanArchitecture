@@ -5,41 +5,53 @@ using BookStore.Domain.Entities;
 
 namespace BookStore.Application.Common.Shorting
 {
-
     public static class SortingExtensions
     {
+        private static String CreateOrderByQuery<T>(String orderByQueryString)
+        {
+            var orderParams = orderByQueryString.Trim().Split(',');
+
+            var propertyInfos = typeof(T)
+                .GetProperties(BindingFlags.Public | BindingFlags.Instance);
+
+            var orderQueryBuilder = new StringBuilder();
+
+            foreach (var param in orderParams)
+            {
+                if (string.IsNullOrWhiteSpace(param))
+                    continue;
+
+                var propertyFromQueryName = param.Split(' ')[0];
+
+                var objectProperty = propertyInfos
+                    .FirstOrDefault(pi => pi.Name.Equals(propertyFromQueryName,
+                    StringComparison.InvariantCultureIgnoreCase));
+
+                if (objectProperty is null)
+                    continue;
+
+                var direction = param.EndsWith(" desc") ? "descending" : "ascending";
+
+                orderQueryBuilder.Append($"{objectProperty.Name.ToString()}  {direction},");
+            }
+
+            var orderQuery = orderQueryBuilder.ToString().TrimEnd(',', ' ');
+
+            return orderQuery;
+        }
+
         public static IQueryable<Book> ApplySorting(this IQueryable<Book> query, string orderBy)
         {
             if (string.IsNullOrEmpty(orderBy))
                 return query.OrderBy(b => b.Id);
 
-            var orderParams = orderBy.Trim().Split(",");
-            var properties = typeof(Book).GetProperties(BindingFlags.Public | BindingFlags.Instance);
-
-            var orderqueryBuilder = new StringBuilder();
-
-            foreach (var param in orderParams)
-            {
-                if (string.IsNullOrEmpty(param))
-                    continue;
-
-                var propertyFromQuaryName = param.Split(" ")[0];
-                var objectproperty = properties.FirstOrDefault(x => x.Name.Equals(propertyFromQuaryName, StringComparison.InvariantCultureIgnoreCase));
-
-                if (objectproperty is null)
-                    continue;
-
-                var direction = param.EndsWith(" desc") ? "descending" : "ascending";
-
-                orderqueryBuilder.Append($"{objectproperty.Name.ToString()} {direction},");
-
-            }
-
-            var orderQuery = orderqueryBuilder.ToString().TrimEnd(',', ' ');
+            var orderQuery = CreateOrderByQuery<Book>(orderBy);
             if (orderQuery is null)
                 query.OrderBy(b => b.Id);
 
             return query.OrderBy(orderQuery);
         }
+
+       
     }
 }
