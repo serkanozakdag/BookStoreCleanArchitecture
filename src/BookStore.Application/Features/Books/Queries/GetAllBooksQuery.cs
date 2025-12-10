@@ -18,7 +18,8 @@ namespace BookStore.Application.Features.Books.Queries
         public string? SearchTerm { get; set; }
         public string? OrderBy { get; set; }
         public bool TrackChange { get; init; } = false;
-        
+        public string? Fields { get; init; }
+
 
     }
 }

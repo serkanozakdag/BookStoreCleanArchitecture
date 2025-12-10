@@ -1,10 +1,12 @@
 ﻿using System.Text.Json;
+using BookStore.Application.DataTransferObjects;
 using BookStore.Application.Features.Books.Commands.CreateBook;
 using BookStore.Application.Features.Books.Commands.DeleteBook;
 using BookStore.Application.Features.Books.Commands.UpdateBook;
 using BookStore.Application.Features.Books.Commands.UpdatePatchBook;
 using BookStore.Application.Features.Books.Queries;
 using BookStore.Domain.Entities;
+using BookStore.Presentation.Services.DataShaping;
 using MediatR;
 using Microsoft.AspNetCore.JsonPatch;
 using Microsoft.AspNetCore.Mvc;
@@ -18,23 +20,24 @@ namespace BookStore.Presentation.Controllers
     public class BooksController : ControllerBase
     {
         private readonly IMediator _mediator;
+        private readonly IDataShaper<BookDto> _shaper;
 
-        public BooksController(IMediator mediator)
+        public BooksController(IMediator mediator, IDataShaper<BookDto> shaper)
         {
             _mediator = mediator;
+            _shaper = shaper;
         }
 
         [HttpGet]
         public async Task<IActionResult> GetAllBooks([FromQuery] GetAllBooksQuery booksQuery)
         {
             var fixedQuery = booksQuery with { TrackChange = false };
-
-            var pagedResult = await _mediator
-                .Send(fixedQuery);
+            var pagedResult = await _mediator.Send(fixedQuery);
+            var shapedEntity = _shaper.ShapeData(pagedResult.Items, booksQuery.Fields);
 
             Response.Headers.Add("X-Pagination", JsonSerializer.Serialize(pagedResult.PagedMetaData));
 
-            return Ok(pagedResult.Items);
+            return Ok(shapedEntity);
         }
 
 

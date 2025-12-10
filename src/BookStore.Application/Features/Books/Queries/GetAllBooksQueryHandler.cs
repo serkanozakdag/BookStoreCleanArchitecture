@@ -8,7 +8,7 @@ using MediatR;
 
 namespace BookStore.Application.Features.Books.Queries
 {
-    public class GetAllBooksQueryHandler : IRequestHandler<GetAllBooksQuery, PagedResult<BookDto?>>
+    public class GetAllBooksQueryHandler : IRequestHandler<GetAllBooksQuery, PagedResult<BookDto>>
     {
         private readonly IRepositoryManager _manager;
         private readonly IMapper _mapper;
@@ -19,7 +19,7 @@ namespace BookStore.Application.Features.Books.Queries
             _mapper = mapper;
         }
 
-        public async Task<PagedResult<BookDto?>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
+        public async Task<PagedResult<BookDto>> Handle(GetAllBooksQuery request, CancellationToken cancellationToken)
         {
             var bookFilter = _mapper.Map<BookFilter>(request);
 
@@ -29,7 +29,7 @@ namespace BookStore.Application.Features.Books.Queries
 
             var entities = await _manager.Book.GetAllBooksAsync(bookFilter, request.TrackChange);
 
-            return _mapper.Map<PagedResult<BookDto?>>(entities);
+            return _mapper.Map<PagedResult<BookDto>>(entities);
 
         }
     }
