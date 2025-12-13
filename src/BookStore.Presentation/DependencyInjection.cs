@@ -1,5 +1,8 @@
 ﻿using BookStore.Application.DataTransferObjects;
 using BookStore.Presentation.Services.DataShaping;
+using BookStore.Presentation.Services.Hateoas;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Formatters;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace BookStore.Presentation
@@ -9,7 +12,35 @@ namespace BookStore.Presentation
 
         public static IServiceCollection AddBookStorePresentation(this IServiceCollection services)
         {
+            services.AddHttpContextAccessor();
             services.AddScoped<IDataShaper<BookDto>, DataShaper<BookDto>>();
+            services.AddScoped<IBookLinks, BookLinks>();
+            
+
+            services.Configure<MvcOptions>(config =>
+            {
+                // Json Hateoas MediaType
+                var systemTextJsonOutputFormatter = config
+                .OutputFormatters
+                .OfType<SystemTextJsonOutputFormatter>()?.FirstOrDefault();
+
+                if (systemTextJsonOutputFormatter != null)
+                {
+                    systemTextJsonOutputFormatter.SupportedMediaTypes
+                    .Add("application/vnd.bookstore.hateoas+json");
+                }
+
+                // Xml Hateoas MediaType
+                var xmlOutputFormatter = config
+                .OutputFormatters
+                .OfType<XmlDataContractSerializerOutputFormatter>()?.FirstOrDefault();
+
+                if (xmlOutputFormatter is not null)
+                {
+                    xmlOutputFormatter.SupportedMediaTypes
+                    .Add("application/vnd.bookstore.hateoas+xml");
+                }
+            });
 
             return services;
         }

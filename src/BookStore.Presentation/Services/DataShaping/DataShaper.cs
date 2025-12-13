@@ -1,5 +1,5 @@
-﻿using System.Dynamic;
-using System.Reflection;
+﻿using System.Reflection;
+using BookStore.Presentation.Models;
 
 namespace BookStore.Presentation.Services.DataShaping
 {
@@ -11,14 +11,14 @@ namespace BookStore.Presentation.Services.DataShaping
         {
             Properties = typeof(T).GetProperties();
         }
-        public IEnumerable<ExpandoObject> ShapeData(IEnumerable<T> entities, string? fields)
+        public IEnumerable<ShapedEntity> ShapeData(IEnumerable<T> entities, string? fields)
         {
             var requaredProperties = GetRequerdProperties(fields);
             return FetchData(entities, requaredProperties);
 
         }
 
-        public ExpandoObject ShapeData(T entity, string? fields)
+        public ShapedEntity ShapeData(T entity, string? fields)
         {
             var requaredProperties = GetRequerdProperties(fields);
             return FetchDataForEntity(entity, requaredProperties);
@@ -49,22 +49,24 @@ namespace BookStore.Presentation.Services.DataShaping
             return PropertyInfoList;
         }
 
-        private ExpandoObject FetchDataForEntity(T entity, IEnumerable<PropertyInfo> requerdProperties)
+        private ShapedEntity FetchDataForEntity(T entity, IEnumerable<PropertyInfo> requerdProperties)
         {
-            var shapedObject = new ExpandoObject();
+            var shapedObject = new ShapedEntity();
 
             foreach (var item in requerdProperties)
             {
                 var objectpropertyvalue = item.GetValue(entity);
-                shapedObject.TryAdd(item.Name, objectpropertyvalue);
+                shapedObject.Entity.TryAdd(item.Name, objectpropertyvalue);
             }
+
+             shapedObject.Id = (int) entity.GetType().GetProperty("Id").GetValue(entity) ;
             return shapedObject;
         }
 
-        private IEnumerable<ExpandoObject> FetchData(IEnumerable<T> entities, IEnumerable<PropertyInfo> requerdProperties)
+        private IEnumerable<ShapedEntity> FetchData(IEnumerable<T> entities, IEnumerable<PropertyInfo> requerdProperties)
         {
 
-            var shapedList = new List<ExpandoObject>();
+            var shapedList = new List<ShapedEntity>();
             foreach (var entity in entities)
             {
                 var shapedObject = FetchDataForEntity(entity, requerdProperties);
