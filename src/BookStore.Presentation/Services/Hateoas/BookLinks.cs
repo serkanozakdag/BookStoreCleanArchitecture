@@ -3,6 +3,7 @@ using BookStore.Presentation.LinkModels;
 using BookStore.Presentation.Models;
 using BookStore.Presentation.Services.DataShaping;
 using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Routing;
 using Microsoft.Net.Http.Headers;
 
 namespace BookStore.Presentation.Services.Hateoas
@@ -12,26 +13,28 @@ namespace BookStore.Presentation.Services.Hateoas
         private readonly IDataShaper<BookDto> _dataShaper;
         private readonly IHttpContextAccessor? _httpContextAccessor;
 
+
         public BookLinks(IDataShaper<BookDto> dataShapper, IHttpContextAccessor httpContextAccessor)
         {
             _dataShaper = dataShapper;
             _httpContextAccessor = httpContextAccessor;
+
         }
 
         public LinkResponse TryGenerateLinks(IEnumerable<BookDto> booksDto, string filelds)
         {
-            var shapedBooks = _dataShaper.ShapeData(booksDto, filelds)
+            if (ShouldGenerateLink())
+                return ReturnLinkedBooksDto(booksDto, filelds);
+
+            var shapedBooksDto = _dataShaper.ShapeData(booksDto, filelds)
                 .Select(s => s.Entity)
                 .ToList();
 
-            if (ShouldGenerateLink())
-                return ReturnLinkedBooks(booksDto, filelds);
-
-            return new LinkResponse { HasLinks = false, ShapedEntities = shapedBooks };
+            return new LinkResponse { HasLinks = false, ShapedEntities = shapedBooksDto };
 
         }
 
-        private LinkResponse ReturnLinkedBooks(IEnumerable<BookDto> booksDto, string filelds)
+        private LinkResponse ReturnLinkedBooksDto(IEnumerable<BookDto> booksDto, string filelds)
         {
 
             var shapedBooks = _dataShaper.ShapeData(booksDto, filelds)
@@ -40,24 +43,54 @@ namespace BookStore.Presentation.Services.Hateoas
 
             for (int index = 0; index < booksDto.Count(); index++)
             {
-                var bookLinks = new List<Link>
-                {
-                    new Link("Href1","Rel1","Method1"),
-                    new Link("Href2","Rel2","Method2"),
-                    
-                };
+                var bookLinks = CreateForBookDtoLink(booksDto.ToList()[index], filelds);
 
                 shapedBooks[index].Add("Links", bookLinks);
 
             }
 
-            var booksCollection = new LinkCollectionWrapper<Entity>(shapedBooks);
+            var bookcollectionWrapper = new LinkCollectionWrapper<Entity>(shapedBooks);
+
+            CreateForBookDtoLink(bookcollectionWrapper, filelds); //referans parametre olarak geçildiği için CreateForBookDtoLink metodunun içinde setleneck
 
             return new LinkResponse
             {
                 HasLinks = true,
-                LinkedEntities = booksCollection
+                LinkedEntities = bookcollectionWrapper
             };
+        }
+
+        private LinkCollectionWrapper<Entity> CreateForBookDtoLink(LinkCollectionWrapper<Entity> bookcollectionWrapper, string filelds)
+        {
+            bookcollectionWrapper.Links.Add(new Link
+            {
+                Href = $"/api/{_httpContextAccessor.HttpContext.GetRouteData().Values["controller"].ToString().ToLower()}",
+                Rel = "SELF",
+                Method = "GET"
+
+            });
+            return bookcollectionWrapper;
+        }
+        private List<Link> CreateForBookDtoLink(BookDto bookDto, string filelds)
+        {
+
+            var bookDtolink = new List<Link>
+            {
+                new Link
+                {
+                    Href = $"/api/{_httpContextAccessor.HttpContext.GetRouteData().Values["controller"].ToString().ToLower()}/{bookDto.Id}",
+                    Rel = "SELF" ,
+                    Method="GET"
+                },
+                new Link
+                {
+                    Href = $"/api/{_httpContextAccessor.HttpContext.GetRouteData().Values["controller"].ToString().ToLower()}" ,
+                    Rel = "CREATE" ,
+                    Method="POST"
+                },
+
+            };
+            return bookDtolink;
         }
 
         private bool ShouldGenerateLink()
@@ -68,7 +101,6 @@ namespace BookStore.Presentation.Services.Hateoas
             return mediaType.SubTypeWithoutSuffix.EndsWith("hateoas", StringComparison.InvariantCultureIgnoreCase);
 
         }
-
 
     }
 }

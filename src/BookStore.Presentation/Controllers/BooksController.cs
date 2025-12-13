@@ -27,9 +27,11 @@ namespace BookStore.Presentation.Controllers
             _mediator = mediator;
             _bookLinks = bookLinks;
         }
+
         [ServiceFilter(typeof(ValidateMediaTypeAttirubute))]
         [HttpGet]
-        public async Task<IActionResult> GetAllBooks([FromQuery] GetAllBooksQuery booksQuery)
+
+        public async Task<IActionResult> GetAllBooksAsync([FromQuery] GetAllBooksQuery booksQuery)
         {
 
             var fixedQuery = booksQuery with { TrackChange = false };
@@ -45,7 +47,7 @@ namespace BookStore.Presentation.Controllers
 
 
         [HttpGet("{id:int}")]
-        public async Task<IActionResult> GetOneBook([FromRoute(Name = "id")] int id)
+        public async Task<IActionResult> GetOneBookAsync([FromRoute(Name = "id")] int id)
         {
             var book = await _mediator
                 .Send(new GetOneBookByIdQuery { Id = id, TrackChange = false });
@@ -59,7 +61,7 @@ namespace BookStore.Presentation.Controllers
 
 
         [HttpPost]
-        public async Task<IActionResult> CreateOneBook([FromBody] CreateBookCommand bookCommand)
+        public async Task<IActionResult> CreateOneBookAsync([FromBody] CreateBookCommand bookCommand)
         {
             if (bookCommand is null)
                 return BadRequest(); // 400 
@@ -71,7 +73,7 @@ namespace BookStore.Presentation.Controllers
 
 
         [HttpPut("{id:int}")]
-        public async Task<IActionResult> UpdateOneBook([FromRoute(Name = "id")] int id,
+        public async Task<IActionResult> UpdateOneBookAsync([FromRoute(Name = "id")] int id,
            [FromBody] UpdateBookCommand bookCommand)
         {
             if (bookCommand is null)
@@ -85,7 +87,7 @@ namespace BookStore.Presentation.Controllers
         }
 
         [HttpDelete("{id:int}")]
-        public async Task<IActionResult> DeleteOneBook([FromRoute(Name = "id")] int id)
+        public async Task<IActionResult> DeleteOneBookAsync([FromRoute(Name = "id")] int id)
         {
             await _mediator.Send(new DeleteBookCommand(id));
             return NoContent();
@@ -93,7 +95,7 @@ namespace BookStore.Presentation.Controllers
 
 
         [HttpPatch("{id:int}")]
-        public async Task<IActionResult> PartiallyUpdateOneBook([FromRoute(Name = "id")] int id,
+        public async Task<IActionResult> PartiallyUpdateOneBookAsync([FromRoute(Name = "id")] int id,
             [FromBody] JsonPatchDocument<Book?> bookPatch)
         {
             if (bookPatch is null)
