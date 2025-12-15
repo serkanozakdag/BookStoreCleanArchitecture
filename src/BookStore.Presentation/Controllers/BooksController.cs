@@ -30,7 +30,7 @@ namespace BookStore.Presentation.Controllers
 
         [HttpHead]
         [ServiceFilter(typeof(ValidateMediaTypeAttirubute))]
-        [HttpGet]
+        [HttpGet(Name = "GetAllBooksAsync")]
 
         public async Task<IActionResult> GetAllBooksAsync([FromQuery] GetAllBooksQuery booksQuery)
         {
@@ -47,7 +47,7 @@ namespace BookStore.Presentation.Controllers
         }
 
 
-        [HttpGet("{id:int}")]
+        [HttpGet("{id:int}", Name = "GetOneBookAsync")]
         public async Task<IActionResult> GetOneBookAsync([FromRoute(Name = "id")] int id)
         {
             var book = await _mediator
@@ -61,7 +61,7 @@ namespace BookStore.Presentation.Controllers
         }
 
 
-        [HttpPost]
+        [HttpPost(Name = "CreateOneBookAsync")]
         public async Task<IActionResult> CreateOneBookAsync([FromBody] CreateBookCommand bookCommand)
         {
             if (bookCommand is null)
@@ -112,7 +112,7 @@ namespace BookStore.Presentation.Controllers
             return NoContent(); // 204
         }
 
-        [HttpOptions]
+        [HttpOptions(Name = "GetBooksOptions")]
         public IActionResult GetBooksOptions()
         {
             Response.Headers.Add("Allow", "GET,PUT,POST,PATCH,DELETE,HEAD,OPTIONS");

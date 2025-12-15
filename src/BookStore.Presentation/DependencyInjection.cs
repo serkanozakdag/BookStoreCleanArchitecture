@@ -15,7 +15,7 @@ namespace BookStore.Presentation
             services.AddHttpContextAccessor();
             services.AddScoped<IDataShaper<BookDto>, DataShaper<BookDto>>();
             services.AddScoped<IBookLinks, BookLinks>();
-            
+
 
             services.Configure<MvcOptions>(config =>
             {
@@ -28,6 +28,9 @@ namespace BookStore.Presentation
                 {
                     systemTextJsonOutputFormatter.SupportedMediaTypes
                     .Add("application/vnd.bookstore.hateoas+json");
+
+                    systemTextJsonOutputFormatter.SupportedMediaTypes
+                    .Add("application/vnd.bookstore.apiroot+json");
                 }
 
                 // Xml Hateoas MediaType
@@ -39,6 +42,9 @@ namespace BookStore.Presentation
                 {
                     xmlOutputFormatter.SupportedMediaTypes
                     .Add("application/vnd.bookstore.hateoas+xml");
+
+                    xmlOutputFormatter.SupportedMediaTypes
+                    .Add("application/vnd.bookstore.apiroot+xml");
                 }
             });
 

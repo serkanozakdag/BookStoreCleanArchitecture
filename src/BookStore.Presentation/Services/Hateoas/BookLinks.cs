@@ -12,13 +12,14 @@ namespace BookStore.Presentation.Services.Hateoas
     {
         private readonly IDataShaper<BookDto> _dataShaper;
         private readonly IHttpContextAccessor? _httpContextAccessor;
+        private readonly LinkGenerator _linkGenerator;
 
 
-        public BookLinks(IDataShaper<BookDto> dataShapper, IHttpContextAccessor httpContextAccessor)
+        public BookLinks(IDataShaper<BookDto> dataShapper, IHttpContextAccessor httpContextAccessor, LinkGenerator linkGenerator)
         {
             _dataShaper = dataShapper;
             _httpContextAccessor = httpContextAccessor;
-
+            _linkGenerator = linkGenerator;
         }
 
         public LinkResponse TryGenerateLinks(IEnumerable<BookDto> booksDto, string filelds)
@@ -64,8 +65,8 @@ namespace BookStore.Presentation.Services.Hateoas
         {
             bookcollectionWrapper.Links.Add(new Link
             {
-                Href = $"/api/{_httpContextAccessor.HttpContext.GetRouteData().Values["controller"].ToString().ToLower()}",
-                Rel = "SELF",
+                Href = _linkGenerator.GetUriByName(_httpContextAccessor.HttpContext, "GetAllBooksAsync", new { pageNumber = 1, pageSize = 10 }),
+                Rel = "SELF-BOOKS",
                 Method = "GET"
 
             });
@@ -78,14 +79,14 @@ namespace BookStore.Presentation.Services.Hateoas
             {
                 new Link
                 {
-                    Href = $"/api/{_httpContextAccessor.HttpContext.GetRouteData().Values["controller"].ToString().ToLower()}/{bookDto.Id}",
-                    Rel = "SELF" ,
+                    Href = _linkGenerator.GetUriByName(_httpContextAccessor.HttpContext,"GetOneBookAsync", new{ id = bookDto.Id}),
+                    Rel = "SELF-BOOK" ,
                     Method="GET"
                 },
                 new Link
                 {
-                    Href = $"/api/{_httpContextAccessor.HttpContext.GetRouteData().Values["controller"].ToString().ToLower()}" ,
-                    Rel = "CREATE" ,
+                    Href = _linkGenerator.GetUriByName(_httpContextAccessor.HttpContext,"CreateOneBookAsync"),
+                    Rel = "CREATE-BOOK" ,
                     Method="POST"
                 },
 
