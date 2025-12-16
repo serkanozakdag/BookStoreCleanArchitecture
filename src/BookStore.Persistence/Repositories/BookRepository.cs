@@ -9,7 +9,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace BookStore.Persistence.Repositories
 {
-    public sealed class  BookRepository : RepositoryBase<Book>, IBookRepository
+    public sealed class BookRepository : RepositoryBase<Book>, IBookRepository
     {
         public BookRepository(RepositoryContext context) : base(context)
         {
@@ -34,13 +34,18 @@ namespace BookStore.Persistence.Repositories
                 Items = paginationBooks,
                 PagedMetaData = new PagedMetaData
                 {
-                    PageNumber  = bookFilter.PageNumber,
-                    PageSize    = bookFilter.PageSize,
-                    TotalCount  = await query.CountAsync(),
+                    PageNumber = bookFilter.PageNumber,
+                    PageSize = bookFilter.PageSize,
+                    TotalCount = await query.CountAsync(),
                     CurrentPage = bookFilter.PageNumber
                 }
             };
         }
+
+        public async Task<IEnumerable<Book>> GetAllBooksAsync(bool trackChanges) =>
+            await FindAll(trackChanges)
+            .OrderBy(b => b.Id)
+            .ToListAsync();
 
         public async Task<Book?> GetOneBookByIdAsync(int id, bool trackChanges)
         {

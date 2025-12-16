@@ -15,7 +15,13 @@ namespace BookStore.Presentation
             services.AddHttpContextAccessor();
             services.AddScoped<IDataShaper<BookDto>, DataShaper<BookDto>>();
             services.AddScoped<IBookLinks, BookLinks>();
+            services.AddApiVersioning(options =>
+            {
+                options.ReportApiVersions = true;
+                options.AssumeDefaultVersionWhenUnspecified = true;
+                options.DefaultApiVersion = new ApiVersion(1, 0);
 
+            });
 
             services.Configure<MvcOptions>(config =>
             {
