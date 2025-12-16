@@ -6,7 +6,7 @@ namespace BookStore.Presentation.Controllers
 {
     [ApiVersion("2.0")]
     [ApiController]
-    [Route("api/books")]
+    [Route("api/{v:apiversion}/books")]
 
     public class BooksV2Controller : ControllerBase
     {
@@ -23,8 +23,12 @@ namespace BookStore.Presentation.Controllers
         {
             var books = await _mediator.
                 Send(new GetAllBooksQueryV2 { TrackChange = false });
-
-            return Ok(books);
+            var booksV2 = books.Select(b => new
+            {
+                Id = b.Id,
+                Title = b.Title
+            });
+            return Ok(booksV2);
         }
     }
 }
