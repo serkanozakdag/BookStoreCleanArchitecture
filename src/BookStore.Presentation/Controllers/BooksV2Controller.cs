@@ -6,7 +6,7 @@ namespace BookStore.Presentation.Controllers
 {
     [ApiVersion("2.0")]
     [ApiController]
-    [Route("api/{v:apiversion}/books")]
+    [Route("api/books")]
 
     public class BooksV2Controller : ControllerBase
     {

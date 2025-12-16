@@ -3,6 +3,7 @@ using BookStore.Presentation.Services.DataShaping;
 using BookStore.Presentation.Services.Hateoas;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Formatters;
+using Microsoft.AspNetCore.Mvc.Versioning;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace BookStore.Presentation
@@ -20,6 +21,7 @@ namespace BookStore.Presentation
                 options.ReportApiVersions = true;
                 options.AssumeDefaultVersionWhenUnspecified = true;
                 options.DefaultApiVersion = new ApiVersion(1, 0);
+                options.ApiVersionReader = new HeaderApiVersionReader("api-version");
 
             });
 
