@@ -1,4 +1,5 @@
 ﻿using BookStore.Application.DataTransferObjects;
+using BookStore.Presentation.Controllers;
 using BookStore.Presentation.Services.DataShaping;
 using BookStore.Presentation.Services.Hateoas;
 using Microsoft.AspNetCore.Mvc;
@@ -22,6 +23,14 @@ namespace BookStore.Presentation
                 options.AssumeDefaultVersionWhenUnspecified = true;
                 options.DefaultApiVersion = new ApiVersion(1, 0);
                 options.ApiVersionReader = new HeaderApiVersionReader("api-version");
+
+                options.Conventions
+                .Controller<BooksController>()
+                .HasApiVersion(new ApiVersion(1, 0));
+
+                options.Conventions
+                .Controller<BooksV2Controller>()
+                .HasDeprecatedApiVersion(new ApiVersion(2, 0));
 
             });
 

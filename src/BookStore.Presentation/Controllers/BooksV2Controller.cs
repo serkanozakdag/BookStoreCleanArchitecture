@@ -4,7 +4,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace BookStore.Presentation.Controllers
 {
-    [ApiVersion("2.0",Deprecated =true)]
+    //[ApiVersion("2.0",Deprecated =true)]
     [ApiController]
     [Route("api/books")]
 
