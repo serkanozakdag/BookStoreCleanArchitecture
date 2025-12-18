@@ -1,3 +1,4 @@
+using AspNetCoreRateLimit;
 using BookStore.Application;
 using BookStore.Application.Common.Interfaces;
 using BookStore.Infrastructure;
@@ -30,13 +31,20 @@ builder.Services.AddBookStoreInfrastructure(builder.Configuration);
 builder.Services.AddBookStorePresentation();
 builder.Services.ConfigureActionFilter();
 
+//Rate Limiting
+builder.Services.AddMemoryCache();
+builder.Services.Configure<IpRateLimitOptions>(builder.Configuration.GetSection("IpRateLimiting"));
+builder.Services.AddSingleton<IRateLimitCounterStore, MemoryCacheRateLimitCounterStore>();
+builder.Services.AddSingleton<IIpPolicyStore, MemoryCacheIpPolicyStore>();
+builder.Services.AddSingleton<IRateLimitConfiguration, RateLimitConfiguration>();
+builder.Services.AddSingleton<IProcessingStrategy, AsyncKeyLockProcessingStrategy>();
+
 var app = builder.Build();
 
 var logger = app.Services.GetRequiredService<IloggerService>();
 
 app.ConfigureExceptionHandler(logger);
 
-app.UseHttpCacheHeaders();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -54,7 +62,10 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
+app.UseIpRateLimiting();
 app.UseCors("CorsPolicy");
+app.UseHttpCacheHeaders();
+
 
 app.UseAuthorization();
 
