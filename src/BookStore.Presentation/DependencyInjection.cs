@@ -2,6 +2,7 @@
 using BookStore.Presentation.Controllers;
 using BookStore.Presentation.Services.DataShaping;
 using BookStore.Presentation.Services.Hateoas;
+using Marvin.Cache.Headers;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Formatters;
 using Microsoft.AspNetCore.Mvc.Versioning;
@@ -17,6 +18,17 @@ namespace BookStore.Presentation
             services.AddHttpContextAccessor();
             services.AddScoped<IDataShaper<BookDto>, DataShaper<BookDto>>();
             services.AddScoped<IBookLinks, BookLinks>();
+            services.AddHttpCacheHeaders(expirationOptions =>
+            {
+                expirationOptions.MaxAge = 15;
+                expirationOptions.CacheLocation = CacheLocation.Public;
+
+            }, validatiOptions =>
+            {
+                validatiOptions.MustRevalidate = true;
+
+            });
+
             services.AddApiVersioning(options =>
             {
                 options.ReportApiVersions = true;
@@ -33,7 +45,6 @@ namespace BookStore.Presentation
                 .HasDeprecatedApiVersion(new ApiVersion(2, 0));
 
             });
-
             services.Configure<MvcOptions>(config =>
             {
                 // Json Hateoas MediaType

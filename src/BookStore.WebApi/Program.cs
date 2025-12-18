@@ -36,6 +36,8 @@ var logger = app.Services.GetRequiredService<IloggerService>();
 
 app.ConfigureExceptionHandler(logger);
 
+app.UseHttpCacheHeaders();
+
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
