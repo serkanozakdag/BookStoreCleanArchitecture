@@ -119,5 +119,19 @@ namespace BookStore.Presentation.Controllers
             Response.Headers.Add("Allow", "GET,PUT,POST,PATCH,DELETE,HEAD,OPTIONS");
             return Ok();
         }
+
+        // Client IP ve Host forwarding testi için
+        [HttpGet("debug/headers")]
+        public IActionResult DebugHeaders()
+        {
+            return Ok(new
+            {
+                RemoteIp = HttpContext.Connection.RemoteIpAddress?.ToString(),
+                XForwardedFor = HttpContext.Request.Headers["X-Forwarded-For"].ToString(),
+                XForwardedProto = HttpContext.Request.Headers["X-Forwarded-Proto"].ToString(),
+                Host = HttpContext.Request.Host.ToString(),
+                Scheme = HttpContext.Request.Scheme
+            });
+        }
     }
 }

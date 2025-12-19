@@ -1,4 +1,7 @@
-﻿using BookStore.Presentation.ActionFilters;
+﻿using System.Net;
+using AspNetCoreRateLimit;
+using BookStore.Presentation.ActionFilters;
+using Microsoft.AspNetCore.HttpOverrides;
 using Presentation.ActionFilters;
 
 namespace BookStore.WebApi.Extensions
@@ -8,7 +11,7 @@ namespace BookStore.WebApi.Extensions
         public static void ConfigureActionFilter(this IServiceCollection services)
         {
             services.AddSingleton<LogFilterAttribute>();
-            
+
             services.AddScoped<ValidateMediaTypeAttirubute>();
 
         }
@@ -24,6 +27,30 @@ namespace BookStore.WebApi.Extensions
                     .WithExposedHeaders("X-Pagination")
                 );
             });
+        }
+
+        public static void ConfigureRateLimitingOptions(this IServiceCollection services, IConfiguration configuration)
+        {
+            services.AddMemoryCache();
+
+            //Client IP ve Host forwarding
+            services.Configure<ForwardedHeadersOptions>(options =>
+            {
+                options.ForwardedHeaders =
+                    ForwardedHeaders.XForwardedFor |
+                    ForwardedHeaders.XForwardedProto;
+
+                // Docker bridge network için
+                options.KnownNetworks.Add(new Microsoft.AspNetCore.HttpOverrides.IPNetwork(IPAddress.Parse("172.18.0.0"), 16));
+            });
+
+            //Rate Limiting
+            services.Configure<IpRateLimitOptions>(configuration.GetSection("IpRateLimiting"));
+            services.AddSingleton<IRateLimitCounterStore, MemoryCacheRateLimitCounterStore>();
+            services.AddSingleton<IIpPolicyStore, MemoryCacheIpPolicyStore>();
+            services.AddSingleton<IRateLimitConfiguration, RateLimitConfiguration>();
+            services.AddSingleton<IProcessingStrategy, AsyncKeyLockProcessingStrategy>();
+
         }
     }
 }

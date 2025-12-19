@@ -31,13 +31,8 @@ builder.Services.AddBookStoreInfrastructure(builder.Configuration);
 builder.Services.AddBookStorePresentation();
 builder.Services.ConfigureActionFilter();
 
-//Rate Limiting
-builder.Services.AddMemoryCache();
-builder.Services.Configure<IpRateLimitOptions>(builder.Configuration.GetSection("IpRateLimiting"));
-builder.Services.AddSingleton<IRateLimitCounterStore, MemoryCacheRateLimitCounterStore>();
-builder.Services.AddSingleton<IIpPolicyStore, MemoryCacheIpPolicyStore>();
-builder.Services.AddSingleton<IRateLimitConfiguration, RateLimitConfiguration>();
-builder.Services.AddSingleton<IProcessingStrategy, AsyncKeyLockProcessingStrategy>();
+builder.Services.ConfigureRateLimitingOptions(builder.Configuration);
+
 
 var app = builder.Build();
 
@@ -46,7 +41,6 @@ var logger = app.Services.GetRequiredService<IloggerService>();
 app.ConfigureExceptionHandler(logger);
 
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
@@ -61,11 +55,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
+app.UseForwardedHeaders();// IpRateLimit’ten önce çalýþmalý
 app.UseIpRateLimiting();
 app.UseCors("CorsPolicy");
 app.UseHttpCacheHeaders();
-
 
 app.UseAuthorization();
 
