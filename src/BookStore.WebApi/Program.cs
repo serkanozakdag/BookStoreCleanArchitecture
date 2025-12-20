@@ -29,8 +29,8 @@ builder.Services.AddBookStoreApplication();
 builder.Services.AddBookStorePersistence(builder.Configuration);
 builder.Services.AddBookStoreInfrastructure(builder.Configuration);
 builder.Services.AddBookStorePresentation();
-builder.Services.ConfigureActionFilter();
 
+builder.Services.ConfigureActionFilter();
 builder.Services.ConfigureRateLimitingOptions(builder.Configuration);
 
 
@@ -60,6 +60,7 @@ app.UseIpRateLimiting();
 app.UseCors("CorsPolicy");
 app.UseHttpCacheHeaders();
 
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();

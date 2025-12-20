@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace BookStore.WebApi.Migrations
 {
     [DbContext(typeof(RepositoryContext))]
-    [Migration("20251129170247_bıık_init")]
-    partial class bıık_init
+    [Migration("20251220192003_InitBooks")]
+    partial class InitBooks
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

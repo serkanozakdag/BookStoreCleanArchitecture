@@ -1,5 +1,5 @@
-﻿using System.Reflection;
-using BookStore.Domain.Entities;
+﻿using BookStore.Domain.Entities;
+using BookStore.Persistence.EF.Config;
 using Microsoft.EntityFrameworkCore;
 
 namespace BookStore.Persistence.EF
@@ -14,8 +14,11 @@ namespace BookStore.Persistence.EF
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            modelBuilder.ApplyConfiguration(new BookConfig());
+            modelBuilder.ApplyConfiguration(new LogConfig());
             base.OnModelCreating(modelBuilder);
-            modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
+
+            // modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
         }
     }
 }
