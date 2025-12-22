@@ -2,6 +2,7 @@
 using BookStore.Application.Common.Interfaces;
 using BookStore.Application.Common.Services;
 using BookStore.Application.Common.Validators;
+using BookStore.Application.Features.Authentication.Commands.Register;
 using BookStore.Application.Features.Books.Commands;
 using FluentValidation;
 using MediatR;
@@ -27,8 +28,11 @@ namespace BookStore.Application
 
             // Abstract Validator ve Abstract Command class'larından  türeyenleri teker teker IoC'ye kaydetmek yerine,buşekilde topluca kaydediyoruz. 
             // Bu sayede yeni eklenen validator'lar için ayrıca IoC kaydı yapmaya gerek kalmıyor.
+            services.AddTransient<IValidator<RegisterCommand>, AuthValidation>();
+
             services.AddValidatorsFromAssemblyContaining<BaseBookValidator<BooksCommand>>();
             services.AddTransient(typeof(IPipelineBehavior<,>), typeof(ValidationBehavior<,>));
+
 
             return services;
         }

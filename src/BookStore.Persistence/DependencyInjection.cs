@@ -1,5 +1,7 @@
 ﻿using BookStore.Application.Common.Interfaces.EfCore;
+using BookStore.Persistence.Authentication;
 using BookStore.Persistence.EF;
+using BookStore.Persistence.Mappings;
 using BookStore.Persistence.Models;
 using BookStore.Persistence.Repositories;
 using Microsoft.AspNetCore.Identity;
@@ -35,7 +37,6 @@ namespace BookStore.Persistence
            .AddEntityFrameworkStores<IdentityContext>()
            .AddDefaultTokenProviders();
 
-
             //Repository
             services.AddDbContext<RepositoryContext>(options =>
             {
@@ -45,7 +46,10 @@ namespace BookStore.Persistence
                 });
             });
             services.AddScoped<IRepositoryManager, RepositoryManager>();
-
+            
+            //Services
+            services.AddScoped<IAuthService, AuthManager>();
+            services.AddAutoMapper(typeof(AuthProfile));
             return services;
         }
     }
