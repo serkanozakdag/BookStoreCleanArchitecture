@@ -32,7 +32,7 @@ builder.Services.AddBookStorePresentation();
 
 builder.Services.ConfigureActionFilter();
 builder.Services.ConfigureRateLimitingOptions(builder.Configuration);
-
+builder.Services.ConfigureJWT(builder.Configuration);
 
 var app = builder.Build();
 

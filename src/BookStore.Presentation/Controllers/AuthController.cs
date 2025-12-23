@@ -1,4 +1,5 @@
-﻿using BookStore.Application.Features.Authentication.Commands.Register;
+﻿using BookStore.Application.Features.Authentication.Commands.Login;
+using BookStore.Application.Features.Authentication.Commands.Register;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -30,6 +31,15 @@ namespace BookStore.Presentation.Controllers
             }
 
             return StatusCode(201);
+        }
+        [HttpPost("login")]
+        public async Task<IActionResult> LoginAsync([FromBody] LoginCommand loginCommand)
+        {
+            var token = await _mediator.Send(loginCommand);
+
+            if (string.IsNullOrEmpty(token))
+                return Unauthorized();
+            return Ok(new { accessToken = token });
         }
     }
 }

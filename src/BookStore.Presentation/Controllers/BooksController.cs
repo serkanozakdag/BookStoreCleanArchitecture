@@ -8,6 +8,7 @@ using BookStore.Domain.Entities;
 using BookStore.Presentation.ActionFilters;
 using BookStore.Presentation.Services.Hateoas;
 using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.JsonPatch;
 using Microsoft.AspNetCore.Mvc;
 using Presentation.ActionFilters;
@@ -28,7 +29,7 @@ namespace BookStore.Presentation.Controllers
             _mediator = mediator;
             _bookLinks = bookLinks;
         }
-
+        [Authorize]
         [HttpHead]
         [ServiceFilter(typeof(ValidateMediaTypeAttirubute))]
         [HttpGet(Name = "GetAllBooksAsync")]
