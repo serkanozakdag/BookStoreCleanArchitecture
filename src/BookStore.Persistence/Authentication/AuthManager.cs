@@ -14,7 +14,7 @@ namespace BookStore.Persistence.Authentication
         private readonly IMapper _mapper;
         private readonly IloggerService _logger;
 
-        private User _user;
+        private User? _user;
 
         public AuthManager(UserManager<User> userManager, IMapper mapper, IloggerService logger)
         {
@@ -60,6 +60,25 @@ namespace BookStore.Persistence.Authentication
                 claims.Add(new Claim(ClaimTypes.Role, role));
             }
             return claims;
+        }
+
+        public async Task CreateRefreshTokenAsync(string refreshToken)
+        {
+            _user.RefreshToken = refreshToken;
+            _user.RefreshTokenExpiryTime = DateTime.Now.AddDays(7);
+            await _userManager.UpdateAsync(_user);
+
+        }
+
+        public async Task<bool> ValidateRefreshTokenAsync(TokenDto tokenDto, string identityName)
+        {
+            var user = await _userManager.FindByNameAsync(identityName);
+
+            if (user is null || user.RefreshToken != tokenDto.RefreshToken || user.RefreshTokenExpiryTime <= DateTime.Now)
+                return false;
+            _user = user;
+
+            return true;
         }
     }
 }

@@ -6,7 +6,7 @@ using MediatR;
 
 namespace BookStore.Application.Features.Authentication.Commands.Login
 {
-    public record LoginHandler : IRequestHandler<LoginCommand, string>
+    public record LoginHandler : IRequestHandler<LoginCommand, TokenDto>
     {
         private readonly IMapper _mapper;
         private readonly ITokenService _tokenService;
@@ -19,14 +19,13 @@ namespace BookStore.Application.Features.Authentication.Commands.Login
             _authService = authService;
         }
 
-        public async Task<string> Handle(LoginCommand request, CancellationToken cancellationToken)
+        public async Task<TokenDto> Handle(LoginCommand request, CancellationToken cancellationToken)
         {
             var loginDto = _mapper.Map<LoginDto>(request);
             var result = await _authService.ValidateUserAsync(loginDto);
             if (!result)
-                return string.Empty;
+                return new TokenDto();
             return await _tokenService.CraeteTokenAsync();
-           
         }
     }
 }

@@ -34,6 +34,8 @@ namespace BookStore.Application
             
             services.AddTransient<IValidator<RegisterCommand>, AuthValidation>();
             services.AddTransient<IValidator<LoginCommand>, AuthValidation>();
+            //RefreshCommand validation için Ioc Kaydına gerek yok. AddValidatorsFromAssemblyContaining metodu işi hallediyor. 
+            //AuthValidation abstract olduğu için RegisterCommand ve LoginCommand'ın açıkça belirtilmesi gerekir.
 
 
             return services;

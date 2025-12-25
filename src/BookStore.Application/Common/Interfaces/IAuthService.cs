@@ -8,6 +8,8 @@ namespace BookStore.Application.Common.Interfaces.EfCore
     {
         Task<IdentityResult> RegisterUserAsync(RegisterDto registerDto);
         Task<bool> ValidateUserAsync(LoginDto loginDto);
+        Task<bool> ValidateRefreshTokenAsync(TokenDto tokenDto, string identityName);
         Task<List<Claim>> GetClaimsAsync();
+        Task CreateRefreshTokenAsync(string refreshToken);
     }
 }

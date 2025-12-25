@@ -48,7 +48,7 @@ namespace BookStore.Presentation.Controllers
                 Ok(linkResponse.ShapedEntities);
         }
 
-
+        [Authorize]
         [HttpGet("{id:int}", Name = "GetOneBookAsync")]
         public async Task<IActionResult> GetOneBookAsync([FromRoute(Name = "id")] int id)
         {
@@ -62,7 +62,7 @@ namespace BookStore.Presentation.Controllers
 
         }
 
-
+        [Authorize(Roles = "Editor,Admin")]
         [HttpPost(Name = "CreateOneBookAsync")]
         public async Task<IActionResult> CreateOneBookAsync([FromBody] CreateBookCommand bookCommand)
         {
@@ -74,7 +74,7 @@ namespace BookStore.Presentation.Controllers
             return StatusCode(201, bookDto);
         }
 
-
+        [Authorize(Roles = "Editor,Admin")]
         [HttpPut("{id:int}")]
         public async Task<IActionResult> UpdateOneBookAsync([FromRoute(Name = "id")] int id,
            [FromBody] UpdateBookCommand bookCommand)
@@ -88,7 +88,7 @@ namespace BookStore.Presentation.Controllers
             return NoContent(); // 204
 
         }
-
+        [Authorize(Roles = "Admin")]
         [HttpDelete("{id:int}")]
         public async Task<IActionResult> DeleteOneBookAsync([FromRoute(Name = "id")] int id)
         {
@@ -96,7 +96,7 @@ namespace BookStore.Presentation.Controllers
             return NoContent();
         }
 
-
+        [Authorize(Roles = "Editor,Admin")]
         [HttpPatch("{id:int}")]
         public async Task<IActionResult> PartiallyUpdateOneBookAsync([FromRoute(Name = "id")] int id,
             [FromBody] JsonPatchDocument<Book?> bookPatch)

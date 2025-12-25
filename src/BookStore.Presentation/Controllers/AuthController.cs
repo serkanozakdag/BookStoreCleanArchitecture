@@ -1,4 +1,5 @@
 ﻿using BookStore.Application.Features.Authentication.Commands.Login;
+using BookStore.Application.Features.Authentication.Commands.Refresh;
 using BookStore.Application.Features.Authentication.Commands.Register;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
@@ -35,11 +36,19 @@ namespace BookStore.Presentation.Controllers
         [HttpPost("login")]
         public async Task<IActionResult> LoginAsync([FromBody] LoginCommand loginCommand)
         {
-            var token = await _mediator.Send(loginCommand);
+            var tokenDto = await _mediator.Send(loginCommand);
 
-            if (string.IsNullOrEmpty(token))
+            if (tokenDto is null)
                 return Unauthorized();
-            return Ok(new { accessToken = token });
+            return Ok(tokenDto);
+        }
+
+        [HttpPost("refresh")]
+        public async Task<IActionResult> RefreshAsync([FromBody] RefreshCommand refreshCommand)
+        {
+            var refreshDtoReturn = await _mediator.Send(refreshCommand);
+
+            return Ok(refreshDtoReturn);
         }
     }
 }

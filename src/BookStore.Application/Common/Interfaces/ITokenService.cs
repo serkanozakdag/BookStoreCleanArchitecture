@@ -1,7 +1,11 @@
-﻿namespace BookStore.Application.Common.Interfaces
+﻿using BookStore.Application.DataTransferObjects;
+
+namespace BookStore.Application.Common.Interfaces
 {
     public interface ITokenService
     {
-        public Task<string> CraeteTokenAsync();
+        string GetIdentityName(string accessToken);
+        Task<TokenDto> CraeteTokenAsync();
+
     }
 }
