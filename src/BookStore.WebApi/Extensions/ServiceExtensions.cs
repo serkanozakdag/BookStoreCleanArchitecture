@@ -5,7 +5,11 @@ using BookStore.Presentation.ActionFilters;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Any;
+using Microsoft.OpenApi.Models;
 using Presentation.ActionFilters;
+
+
 
 namespace BookStore.WebApi.Extensions
 {
@@ -78,5 +82,99 @@ namespace BookStore.WebApi.Extensions
                 }
             );
         }
+        public static void ConfigureOpenApi(this IServiceCollection services)
+        {
+            services.AddOpenApi("v1", options =>
+            {
+                options.ShouldInclude = (description) => description.GroupName == "v1";
+
+                options.AddDocumentTransformer((document, context, cancellationToken) =>
+                {
+
+                    document.Info = new OpenApiInfo
+                    {
+                        Title = "Bookstore API (Modern)",
+                        Version = "v1",
+                        Description = "BookStore Asp.NetCore Web APi dökümantasyonu",
+                        TermsOfService = new Uri("https://github.com/serkanozakdag"),
+
+                        Contact = new OpenApiContact()
+                        {
+                            Name = "Serkan Özakdağ",
+                            Email = "serkanozakdag@gmail.com",
+                            Url = new Uri("https://github.com/serkanozakdag")
+
+                        }
+                    };
+
+                    return Task.CompletedTask;
+                });
+                options.AddDocumentTransformer((document, context, cancellationToken) =>
+                {
+                    var scheme = new OpenApiSecurityScheme
+                    {
+                        In = ParameterLocation.Header,
+                        Type = SecuritySchemeType.ApiKey,
+                        Description = "JWT Token giriniz: Bearer {token}",
+                        Scheme = "bearer",
+                        BearerFormat = "JWT",
+                        Name = "Authorization"
+
+                    };
+                    document.Components ??= new OpenApiComponents();
+                    document.Components.SecuritySchemes.Add("Bearer", scheme);
+
+                    var reference = new OpenApiReference
+                    {
+                        Type = ReferenceType.SecurityScheme,
+                        Id = "Bearer"
+                    };
+                    document.SecurityRequirements.Add(new OpenApiSecurityRequirement
+                    {
+                        [new OpenApiSecurityScheme { Reference = reference }] = Array.Empty<string>()
+                    });
+
+                    return Task.CompletedTask;
+                });
+
+
+                options.AddOperationTransformer((operation, context, cancellationToken) =>
+                {
+                    operation.Parameters.Add(new OpenApiParameter
+                    {
+                        Name = "api-version",
+                        In = ParameterLocation.Header,
+                        Required = true,
+                        Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("1.0") }
+                    });
+                    return Task.CompletedTask;
+                });
+            });
+            services.AddOpenApi("v2", options =>
+            {
+                options.ShouldInclude = (description) => description.GroupName == "v2";
+                options.AddDocumentTransformer((document, context, cancellationToken) =>
+                {
+                    document.Info = new OpenApiInfo
+                    {
+                        Title = "Bookstore API (Legacy)",
+                        Version = "v2",
+                        Description = "BookStore Asp.NetCore Web APi dökümantasyonu",
+                        TermsOfService = new Uri("https://github.com/serkanozakdag"),
+
+                        Contact = new OpenApiContact()
+                        {
+                            Name = "Serkan Özakdağ",
+                            Email = "serkanozakdag@gmail.com",
+                            Url = new Uri("https://github.com/serkanozakdag")
+
+                        }
+                    };
+
+                    return Task.CompletedTask;
+                });
+            });
+        }
+
     }
 }

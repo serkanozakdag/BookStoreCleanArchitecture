@@ -10,8 +10,7 @@ using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddOpenApi("api");
-
+builder.Services.ConfigureOpenApi();
 builder.Services.AddControllers(
     config =>
     {
@@ -40,28 +39,43 @@ var logger = app.Services.GetRequiredService<IloggerService>();
 
 app.ConfigureExceptionHandler(logger);
 
+app.UseAuthentication();
+app.UseAuthorization();
 
 if (app.Environment.IsDevelopment())
 {
-    app.MapOpenApi();
+    app.MapOpenApi("/openapi/{documentName}.json");
+    //app.MapOpenApi("/openapi/doc1.json");
 
-    app.MapScalarApiReference(options =>
+    app.MapScalarApiReference("/scalar/v1", options =>
     {
-        options.WithTitle("API with Scalar")
-                .WithOpenApiRoutePattern("/openapi/api.json")
-                .Theme = ScalarTheme.BluePlanet; ;
+        options.WithTitle("BooksAPI with Scalar")
+             .WithOpenApiRoutePattern("/openapi/v1.json");
 
+        options.Theme = ScalarTheme.BluePlanet;
+        options.HideModels = true;
+        options.ShowSidebar = false;
+        options.HideSearch = true;
+        options.Layout = ScalarLayout.Classic;
+    });
+    app.MapScalarApiReference("/scalar/v2", options =>
+    {
+        options.WithTitle("BooksAPI with Scalar")
+        .WithOpenApiRoutePattern("/openapi/v2.json");
+
+        options.Theme = ScalarTheme.BluePlanet;
+        options.HideModels = true;
+        options.ShowSidebar = false;
+        options.HideSearch = true;
+        options.Layout = ScalarLayout.Classic;
     });
 }
-
+app.UseStaticFiles();
 app.UseHttpsRedirection();
 app.UseForwardedHeaders();// IpRateLimit’ten önce çalýþmalý
 app.UseIpRateLimiting();
 app.UseCors("CorsPolicy");
 app.UseHttpCacheHeaders();
-
-app.UseAuthentication();
-app.UseAuthorization();
 
 app.MapControllers();
 

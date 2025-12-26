@@ -1,11 +1,11 @@
-﻿using BookStore.Application.DataTransferObjects;
+﻿using Asp.Versioning;
+using BookStore.Application.DataTransferObjects;
 using BookStore.Presentation.Controllers;
 using BookStore.Presentation.Services.DataShaping;
 using BookStore.Presentation.Services.Hateoas;
 using Marvin.Cache.Headers;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Formatters;
-using Microsoft.AspNetCore.Mvc.Versioning;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace BookStore.Presentation
@@ -34,17 +34,30 @@ namespace BookStore.Presentation
                 options.ReportApiVersions = true;
                 options.AssumeDefaultVersionWhenUnspecified = true;
                 options.DefaultApiVersion = new ApiVersion(1, 0);
-                options.ApiVersionReader = new HeaderApiVersionReader("api-version");
+                //options.ApiVersionReader = new HeaderApiVersionReader("api-version");
 
+            })
+
+            .AddMvc(options =>
+            {
                 options.Conventions
                 .Controller<BooksController>()
                 .HasApiVersion(new ApiVersion(1, 0));
 
                 options.Conventions
-                .Controller<BooksV2Controller>()
+                .Controller<WeatherForecastController>()
                 .HasDeprecatedApiVersion(new ApiVersion(2, 0));
 
+                options.Conventions
+                .Controller<BooksV2Controller>()
+                .HasDeprecatedApiVersion(new ApiVersion(2, 0));
+            })
+            .AddApiExplorer(options =>
+            {
+                options.GroupNameFormat = "'v'VVV";
+                options.SubstituteApiVersionInUrl = false;
             });
+
             services.Configure<MvcOptions>(config =>
             {
                 // Json Hateoas MediaType
