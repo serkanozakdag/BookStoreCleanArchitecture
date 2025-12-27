@@ -140,6 +140,15 @@ namespace BookStore.WebApi.Extensions
 
                 options.AddOperationTransformer((operation, context, cancellationToken) =>
                 {
+                    
+                    var queryVersionParam = operation.Parameters
+                        .FirstOrDefault(p => p.Name == "api-version" && p.In == ParameterLocation.Query);
+
+                    if (queryVersionParam != null)
+                    {
+                        operation.Parameters.Remove(queryVersionParam);
+                    }
+
                     operation.Parameters.Add(new OpenApiParameter
                     {
                         Name = "api-version",

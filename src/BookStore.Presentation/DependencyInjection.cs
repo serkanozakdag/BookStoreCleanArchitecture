@@ -1,4 +1,5 @@
 ﻿using Asp.Versioning;
+using Asp.Versioning.Conventions;
 using BookStore.Application.DataTransferObjects;
 using BookStore.Presentation.Controllers;
 using BookStore.Presentation.Services.DataShaping;
@@ -43,6 +44,13 @@ namespace BookStore.Presentation
                 options.Conventions
                 .Controller<BooksController>()
                 .HasApiVersion(new ApiVersion(1, 0));
+                
+                options.Conventions
+                .Controller<CategoriesController>()
+                .HasApiVersion(new ApiVersion(1, 0));
+                options.Conventions
+               .Controller<CategoriesController>()
+               .HasApiVersion(new ApiVersion(2, 0));
 
                 options.Conventions
                 .Controller<WeatherForecastController>()
