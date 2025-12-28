@@ -33,4 +33,8 @@
     <ProjectReference Include="..\BookStore.Presentation\BookStore.Presentation.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Media\" />
+  </ItemGroup>
+
 </Project>

@@ -51,4 +51,6 @@ networks:
 
 volumes:
   mssql_data:
+   external: true
+   name: dockercompose7880535082845726555_mssql_data
   nginx_cache:
