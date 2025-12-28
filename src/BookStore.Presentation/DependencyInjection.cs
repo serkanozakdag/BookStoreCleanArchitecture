@@ -71,8 +71,9 @@ namespace BookStore.Presentation
                 // Json Hateoas MediaType
                 var systemTextJsonOutputFormatter = config
                 .OutputFormatters
-                .OfType<SystemTextJsonOutputFormatter>()?.FirstOrDefault();
-
+                .OfType<NewtonsoftJsonOutputFormatter>()?
+                .FirstOrDefault();
+               
                 if (systemTextJsonOutputFormatter != null)
                 {
                     systemTextJsonOutputFormatter.SupportedMediaTypes
@@ -85,7 +86,8 @@ namespace BookStore.Presentation
                 // Xml Hateoas MediaType
                 var xmlOutputFormatter = config
                 .OutputFormatters
-                .OfType<XmlDataContractSerializerOutputFormatter>()?.FirstOrDefault();
+                .OfType<XmlDataContractSerializerOutputFormatter>()?
+                .FirstOrDefault();
 
                 if (xmlOutputFormatter is not null)
                 {

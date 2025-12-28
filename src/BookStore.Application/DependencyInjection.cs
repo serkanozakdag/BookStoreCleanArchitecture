@@ -18,7 +18,8 @@ namespace BookStore.Application
             // Register application services here
             services.AddMediatR(cfg => cfg.RegisterServicesFromAssembly(Assembly.GetExecutingAssembly()));
             services.AddAutoMapper(typeof(BookProfile));
-            services.AddScoped<IBookLookupService, BookLookupService>();
+            services.AddScoped<IBookLookupService, BookLookupManager>();
+            services.AddScoped<ICategoryLookupService, CategoryLookupManager>();
 
             //services.AddFluentValidationAutoValidation().AddFluentValidationClientsideAdapters();
 

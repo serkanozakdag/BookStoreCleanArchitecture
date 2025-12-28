@@ -47,6 +47,13 @@ namespace BookStore.Presentation.Controllers
                 Ok(linkResponse.LinkedEntities) :
                 Ok(linkResponse.ShapedEntities);
         }
+        [Authorize]
+        [HttpGet("details")]
+        public async Task<IActionResult> GetAllBooksWithDetail()
+        {
+            var booksDetail = await _mediator.Send(new GetAllBooksWithDetailsQuery());
+            return Ok(booksDetail);
+        }
 
         [Authorize]
         [HttpGet("{id:int}", Name = "GetOneBookAsync")]

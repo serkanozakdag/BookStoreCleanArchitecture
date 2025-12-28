@@ -12,6 +12,10 @@ namespace BookStore.Application.Common.Validators
         }
         public override void ValidateCustomRules()
         {
+            RuleFor(b => b.CategoryId)
+                .NotEqual(0)
+                .WithMessage("CategoryId is a required field.");
+            
             base.ValidateCustomRules();
         }
     }

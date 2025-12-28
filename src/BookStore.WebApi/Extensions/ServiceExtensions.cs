@@ -1,8 +1,10 @@
 ﻿using System.Net;
 using System.Text;
+using System.Threading;
 using AspNetCoreRateLimit;
 using BookStore.Presentation.ActionFilters;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Any;
@@ -119,7 +121,7 @@ namespace BookStore.WebApi.Extensions
                         Scheme = "bearer",
                         BearerFormat = "JWT",
                         Name = "Authorization"
-
+                        
                     };
                     document.Components ??= new OpenApiComponents();
                     document.Components.SecuritySchemes.Add("Bearer", scheme);
@@ -136,11 +138,10 @@ namespace BookStore.WebApi.Extensions
 
                     return Task.CompletedTask;
                 });
-
-
+                
                 options.AddOperationTransformer((operation, context, cancellationToken) =>
                 {
-                    
+
                     var queryVersionParam = operation.Parameters
                         .FirstOrDefault(p => p.Name == "api-version" && p.In == ParameterLocation.Query);
 
@@ -152,12 +153,41 @@ namespace BookStore.WebApi.Extensions
                     operation.Parameters.Add(new OpenApiParameter
                     {
                         Name = "api-version",
+                        Description="Api Versiyonu",
                         In = ParameterLocation.Header,
                         Required = true,
                         Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("1.0") }
                     });
                     return Task.CompletedTask;
                 });
+                options.AddOperationTransformer((operation, context, cancellationToken) =>
+                {
+                    var controllerName = context.Description.ActionDescriptor.RouteValues["controller"];
+                    
+                    if (controllerName.ToLower() == "root")
+                    {
+                        operation.Parameters ??= new List<OpenApiParameter>();
+                        operation.Parameters.Add(new OpenApiParameter
+                        {
+                            Name = "Accept",
+                            In = ParameterLocation.Header,
+                            Required = true,
+                            Description = "API Root için özel medya tipi",
+                            Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.apiroot+json") }
+                        });
+
+                    }
+                    if (controllerName.ToLower() == "books")
+                    {   
+                        operation.Parameters ??= new List<OpenApiParameter>();
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/json")}});
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/xml")}});
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.hateoas+xml")}});
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.hateoas+json")}});
+                    }
+                    return Task.CompletedTask;
+                });
+
             });
             services.AddOpenApi("v2", options =>
             {
@@ -184,6 +214,5 @@ namespace BookStore.WebApi.Extensions
                 });
             });
         }
-
     }
 }

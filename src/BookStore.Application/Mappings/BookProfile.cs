@@ -14,16 +14,19 @@ public class BookProfile : Profile
         // Query Mapping
         CreateMap<Book, BookDto>();
         CreateMap<BookDto, Book>();
+        CreateMap<Book, BookDetailsDto>();
+        CreateMap<Category, CategoryDto>();
 
         // Update Command Mapping
         CreateMap<UpdateBookCommand, Book>();
 
         // Create Command Mappings
         CreateMap<CreateBookCommand, BookDto>();
+        CreateMap<CreateBookCommand,Book >();
 
         CreateMap<PagedResult<Book>, PagedResult<BookDto>>();
 
-        CreateMap<GetAllBooksQuery,BookFilter>();
+        CreateMap<GetAllBooksQuery, BookFilter>();
 
     }
 }

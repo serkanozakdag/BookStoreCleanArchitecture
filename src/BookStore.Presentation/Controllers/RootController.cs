@@ -22,6 +22,7 @@ namespace BookStore.Presentation.Controllers
                 return NoContent();
 
             var baseUrl = _linkGenerator.GetUriByName(HttpContext, nameof(BooksController.GetAllBooksAsync), null);
+            var baseUrlCategory = _linkGenerator.GetUriByName(HttpContext, nameof(CategoriesController.GetAllCategoriesAsync),null);
             var rootResponse = new RootResponse();
 
             rootResponse.Links.Add(new Link
@@ -53,6 +54,18 @@ namespace BookStore.Presentation.Controllers
             {
                 Href = baseUrl + "/{id}",
                 Rel = "book",
+                Method = "GET"
+            });
+            rootResponse.Links.Add(new Link
+            {
+                Href = baseUrlCategory + "/{id}",
+                Rel = "category",
+                Method = "GET"
+            });
+            rootResponse.Links.Add(new Link
+            {
+                Href = baseUrlCategory,
+                Rel = "categories-list",
                 Method = "GET"
             });
             rootResponse.Links.Add(new Link

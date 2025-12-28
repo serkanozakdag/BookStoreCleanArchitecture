@@ -1,25 +1,26 @@
-﻿using BookStore.Application.Common.Exceptions;
-using BookStore.Application.Common.Interfaces.EfCore;
-using BookStore.Domain.Entities;
+﻿using AutoMapper;
+using BookStore.Application.Common.Interfaces;
+using BookStore.Application.DataTransferObjects;
 using MediatR;
 
 namespace BookStore.Application.Features.Categories.Queries
 {
-    public record GetOneCategoryByIdHandler : IRequestHandler<GetOneCategoryByIdQuery, Category>
+    public record GetOneCategoryByIdHandler : IRequestHandler<GetOneCategoryByIdQuery, CategoryDto>
     {
-        private readonly IRepositoryManager _manager;
+        private readonly ICategoryLookupService _lookup;
+        private readonly IMapper _mapper;
 
-        public GetOneCategoryByIdHandler(IRepositoryManager manager)
+        public GetOneCategoryByIdHandler(ICategoryLookupService lookup, IMapper mapper)
         {
-            _manager = manager;
+            _lookup = lookup;
+            _mapper = mapper;
         }
 
-        public async Task<Category> Handle(GetOneCategoryByIdQuery request, CancellationToken cancellationToken)
+        public async Task<CategoryDto> Handle(GetOneCategoryByIdQuery request, CancellationToken cancellationToken)
         {
-            var category = await _manager.Category.GetOneCategoryAsync(request.Id, false);
-            if (category is null)
-                throw new CategoryNotFoundException(request.Id);
-            return category;
+            var category = await _lookup.GetOneCategoryAndCheckExists(request.Id, false);
+            return _mapper.Map<CategoryDto>(category);
         }
+
     }
 }

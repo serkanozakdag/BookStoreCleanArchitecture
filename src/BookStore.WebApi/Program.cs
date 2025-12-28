@@ -17,7 +17,7 @@ builder.Services.AddControllers(
         config.RespectBrowserAcceptHeader = true;
         config.ReturnHttpNotAcceptable = true;
 
-    })//.AddNewtonsoftJson()
+    }).AddNewtonsoftJson()
     .AddXmlDataContractSerializerFormatters()
     .AddCustomCsvFormatter()
     .AddApplicationPart(typeof(BooksController).Assembly);

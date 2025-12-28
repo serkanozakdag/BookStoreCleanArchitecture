@@ -30,6 +30,9 @@ namespace BookStore.WebApi.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<int>("CategoryId")
+                        .HasColumnType("int");
+
                     b.Property<decimal>("Price")
                         .HasColumnType("decimal(18,2)");
 
@@ -38,78 +41,92 @@ namespace BookStore.WebApi.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("CategoryId");
+
                     b.ToTable("Books");
 
                     b.HasData(
                         new
                         {
                             Id = 1,
+                            CategoryId = 1,
                             Price = 75m,
                             Title = "Book-1"
                         },
                         new
                         {
                             Id = 2,
+                            CategoryId = 1,
                             Price = 175m,
                             Title = "Book-2"
                         },
                         new
                         {
                             Id = 3,
+                            CategoryId = 1,
                             Price = 375m,
                             Title = "Book-3"
                         },
                         new
                         {
                             Id = 4,
+                            CategoryId = 2,
                             Price = 225m,
                             Title = "Book-4"
                         },
                         new
                         {
                             Id = 5,
+                            CategoryId = 3,
                             Price = 375m,
                             Title = "Book-5"
                         },
                         new
                         {
                             Id = 6,
+                            CategoryId = 2,
                             Price = 520m,
                             Title = "Book-6"
                         },
                         new
                         {
                             Id = 7,
+                            CategoryId = 1,
                             Price = 25m,
                             Title = "Book-7"
                         },
                         new
                         {
                             Id = 8,
+                            CategoryId = 3,
                             Price = 43m,
                             Title = "Book-8"
                         },
                         new
                         {
                             Id = 9,
+                            CategoryId = 2,
                             Price = 95m,
                             Title = "Book-9"
                         },
                         new
                         {
                             Id = 10,
+                            CategoryId = 1,
                             Price = 472m,
                             Title = "Book-10"
                         },
                         new
                         {
                             Id = 11,
+                            CategoryId = 3,
                             Price = 650m,
                             Title = "Book-11"
                         },
                         new
                         {
                             Id = 12,
+                            CategoryId = 2,
                             Price = 728m,
                             Title = "Book-12"
                         });
@@ -179,6 +196,22 @@ namespace BookStore.WebApi.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Logs");
+                });
+
+            modelBuilder.Entity("BookStore.Domain.Entities.Book", b =>
+                {
+                    b.HasOne("BookStore.Domain.Entities.Category", "Category")
+                        .WithMany("Books")
+                        .HasForeignKey("CategoryId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Category");
+                });
+
+            modelBuilder.Entity("BookStore.Domain.Entities.Category", b =>
+                {
+                    b.Navigation("Books");
                 });
 #pragma warning restore 612, 618
         }

@@ -12,6 +12,7 @@ namespace BookStore.Application.Common.Interfaces.EfCore
         void CreateOneBook(Book book);
         void UpdateOneBook(Book book);
         void DeleteOneBook(Book book);
+        Task<IEnumerable<Book>> GetAllBooksWithDetailAsync(bool trackChange);
 
     }
 }

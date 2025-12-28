@@ -47,6 +47,13 @@ namespace BookStore.Persistence.Repositories
             .OrderBy(b => b.Id)
             .ToListAsync();
 
+        public async Task<IEnumerable<Book>> GetAllBooksWithDetailAsync(bool trackChange)=> 
+            await _context
+                .Books
+                .Include(b => b.Category)
+                .OrderBy(b=> b.Id)
+                .ToListAsync();
+
         public async Task<Book?> GetOneBookByIdAsync(int id, bool trackChanges)
         {
             return await FindByCondition(b => b.Id.Equals(id), trackChanges)

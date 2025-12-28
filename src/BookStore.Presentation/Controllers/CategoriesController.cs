@@ -15,14 +15,14 @@ namespace BookStore.Presentation.Controllers
             _mediator = mediator;
         }
 
-        [HttpGet]
-        public async Task<IActionResult> GetAllCategories()
+        [HttpGet(Name = "GetAllCategoriesAsync")]
+        public async Task<IActionResult> GetAllCategoriesAsync()
         {
             return Ok(await _mediator
                 .Send(new GetAllCategoriesQuery()));
         }
         [HttpGet("{id:int}")]
-        public async Task<IActionResult> GetOneCategory([FromRoute(Name ="id")] int id)
+        public async Task<IActionResult> GetOneCategoryAsync([FromRoute(Name ="id")] int id)
         {   
             var category = await _mediator.Send(new GetOneCategoryByIdQuery { Id=id});
             return Ok(category);

@@ -46,8 +46,10 @@ namespace BookStore.Persistence
                 });
             });
             services.AddScoped<IRepositoryManager, RepositoryManager>();
-            
+
             //Services
+            services.AddScoped<IBookRepository, BookRepository>();
+            services.AddScoped<ICategoryRepository, CategoryRepository>();
             services.AddScoped<IAuthService, AuthManager>();
             services.AddAutoMapper(typeof(AuthProfile));
             return services;

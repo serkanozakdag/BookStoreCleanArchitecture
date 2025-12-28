@@ -1,9 +1,9 @@
-﻿using BookStore.Domain.Entities;
+﻿using BookStore.Application.DataTransferObjects;
 using MediatR;
 
 namespace BookStore.Application.Features.Categories.Queries
 {
-    public record GetAllCategoriesQuery : IRequest<IEnumerable<Category>>
+    public record GetAllCategoriesQuery : IRequest<IEnumerable<CategoryDto>>
     {
 
     }
