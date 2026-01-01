@@ -23,8 +23,13 @@ services:
       context: .
       dockerfile: src/BookStore.WebApi/Dockerfile
     environment:
-      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_ENVIRONMENT: Docker
+      Redis__ConnectionString: redis:6379
       ConnectionStrings__DefaultConnection: "Server=mssqldb,1433;Database=${DB_DATABASE};User Id=${MSSQL_USER};Password=${MSSQL_PASSWORD};TrustServerCertificate=True;"
+      # deploy:
+      #   replicas: 2
+      # NOTE: Docker Swarm kullanımı için tasarlanmıştır.
+
     networks:
       - mynetwork
     depends_on:
@@ -41,9 +46,13 @@ services:
      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
      -  nginx_cache:/var/cache/nginx
-
     networks:
       - mynetwork
+  
+  redis:
+   image: redis:7-alpine
+   networks:
+    - mynetwork
 
 networks:
   mynetwork:

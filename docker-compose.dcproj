@@ -14,5 +14,6 @@
     <None Include=".dockerignore" />
     <None Include="nginx\default.conf" />
     <None Include="nginx\nginx.conf" />
+    <None Include="README.md" />
   </ItemGroup>
 </Project>

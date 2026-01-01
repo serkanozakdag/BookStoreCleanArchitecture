@@ -1,10 +1,8 @@
 ﻿using System.Net;
 using System.Text;
-using System.Threading;
 using AspNetCoreRateLimit;
 using BookStore.Presentation.ActionFilters;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
-using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.HttpOverrides;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Any;
@@ -20,11 +18,8 @@ namespace BookStore.WebApi.Extensions
         public static void ConfigureActionFilter(this IServiceCollection services)
         {
             services.AddSingleton<LogFilterAttribute>();
-
             services.AddScoped<ValidateMediaTypeAttirubute>();
-
         }
-
         public static void ConfigureCors(this IServiceCollection services)
         {
             services.AddCors(options =>
@@ -37,10 +32,14 @@ namespace BookStore.WebApi.Extensions
                 );
             });
         }
-
         public static void ConfigureRateLimitingOptions(this IServiceCollection services, IConfiguration configuration)
         {
-            services.AddMemoryCache();
+            //services.AddMemoryCache();
+            services.AddStackExchangeRedisCache(options =>
+            {
+                options.Configuration = configuration.GetConnectionString("Redis:ConnectionString");
+                options.InstanceName = "BookStore:";
+            });
 
             //Client IP ve Host forwarding
             services.Configure<ForwardedHeadersOptions>(options =>
@@ -53,15 +52,14 @@ namespace BookStore.WebApi.Extensions
                 options.KnownNetworks.Add(new Microsoft.AspNetCore.HttpOverrides.IPNetwork(IPAddress.Parse("172.18.0.0"), 16));
             });
 
-            //Rate Limiting
+            //Rate Limiting (Redis)
             services.Configure<IpRateLimitOptions>(configuration.GetSection("IpRateLimiting"));
-            services.AddSingleton<IRateLimitCounterStore, MemoryCacheRateLimitCounterStore>();
-            services.AddSingleton<IIpPolicyStore, MemoryCacheIpPolicyStore>();
+            services.AddSingleton<IRateLimitCounterStore, DistributedCacheRateLimitCounterStore>();
+            services.AddSingleton<IIpPolicyStore, DistributedCacheIpPolicyStore>();
             services.AddSingleton<IRateLimitConfiguration, RateLimitConfiguration>();
             services.AddSingleton<IProcessingStrategy, AsyncKeyLockProcessingStrategy>();
 
         }
-
         public static void ConfigureJWT(this IServiceCollection services, IConfiguration configuration)
         {
             var jwtSettings = configuration.GetSection("JwtSettings");
@@ -121,7 +119,7 @@ namespace BookStore.WebApi.Extensions
                         Scheme = "bearer",
                         BearerFormat = "JWT",
                         Name = "Authorization"
-                        
+
                     };
                     document.Components ??= new OpenApiComponents();
                     document.Components.SecuritySchemes.Add("Bearer", scheme);
@@ -138,7 +136,7 @@ namespace BookStore.WebApi.Extensions
 
                     return Task.CompletedTask;
                 });
-                
+
                 options.AddOperationTransformer((operation, context, cancellationToken) =>
                 {
 
@@ -153,7 +151,7 @@ namespace BookStore.WebApi.Extensions
                     operation.Parameters.Add(new OpenApiParameter
                     {
                         Name = "api-version",
-                        Description="Api Versiyonu",
+                        Description = "Api Versiyonu",
                         In = ParameterLocation.Header,
                         Required = true,
                         Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("1.0") }
@@ -163,7 +161,7 @@ namespace BookStore.WebApi.Extensions
                 options.AddOperationTransformer((operation, context, cancellationToken) =>
                 {
                     var controllerName = context.Description.ActionDescriptor.RouteValues["controller"];
-                    
+
                     if (controllerName.ToLower() == "root")
                     {
                         operation.Parameters ??= new List<OpenApiParameter>();
@@ -178,12 +176,12 @@ namespace BookStore.WebApi.Extensions
 
                     }
                     if (controllerName.ToLower() == "books")
-                    {   
+                    {
                         operation.Parameters ??= new List<OpenApiParameter>();
-                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/json")}});
-                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/xml")}});
-                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.hateoas+xml")}});
-                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.hateoas+json")}});
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/json") } });
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/xml") } });
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.hateoas+xml") } });
+                        operation.Parameters.Add(new OpenApiParameter { Name = "Accept", In = ParameterLocation.Header, Schema = new OpenApiSchema { Type = "string", Default = new OpenApiString("application/vnd.bookstore.hateoas+json") } });
                     }
                     return Task.CompletedTask;
                 });

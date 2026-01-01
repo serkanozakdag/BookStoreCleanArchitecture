@@ -42,7 +42,7 @@ app.ConfigureExceptionHandler(logger);
 app.UseAuthentication();
 app.UseAuthorization();
 
-if (app.Environment.IsDevelopment())
+if (app.Environment.IsDevelopment() || app.Environment.EnvironmentName== "Docker")
 {
     app.MapOpenApi("/openapi/{documentName}.json");
     //app.MapOpenApi("/openapi/doc1.json");
